@@ -1,0 +1,285 @@
+batch 20261107-073022-dialect-terse: 160 runs (4 tasks x 2 agents x 2 conditions x 10 repeats), 8 parallel
+[1/160] h03v3/terse dialect pi:gpt-5.6-luna r1: extra_columns (25/25 rows, 7 queries, 33s, $0.0031)
+[2/160] h03v3/terse bare pi:grok-4.7 r1: extra_columns (25/25 rows, 8 queries, 35s, $0.0474)
+[3/160] h03v3/terse bare pi:gpt-5.6-luna r1: extra_columns (25/25 rows, 7 queries, 36s, $0.0028)
+[4/160] h02v3/terse dialect pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 8 queries, 45s, $0.0038)
+[5/160] h02v3/terse bare pi:gpt-5.6-luna r1: values_differ (5/5 rows, 9 queries, 46s, $0.0038)
+    no declared column matches sprees on the paired rows
+[6/160] h03v3/terse dialect pi:grok-4.7 r1: values_differ [not submitted; graded last_query] (25/25 rows, 11 queries, 78s, $0.0341)
+    first diff at row 0: got ('ALGERIA', 87.0, 248.0, 127800879.3238) expected ('ALGERIA', 334.0, 87.0, 0.5020717872193129)
+[7/160] h04v3/terse bare pi:gpt-5.6-luna r1: values_differ (5/5 rows, 11 queries, 57s, $0.0053)
+    no declared column matches p90_order_size on the paired rows
+[8/160] h04v3/terse dialect pi:gpt-5.6-luna r1: values_differ (5/5 rows, 11 queries, 71s, $0.0065)
+    no declared column matches p90_order_size on the paired rows
+[9/160] h02v3/terse dialect pi:grok-4.7 r1: values_differ (5/5 rows, 20 queries, 136s, $0.1320)
+    no declared column matches sprees on the paired rows
+[10/160] h06v3/terse bare pi:gpt-5.6-luna r1: columns_differ (5/5 rows, 12 queries, 59s, $0.0050)
+    got 5 columns ['s_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[11/160] h02v3/terse bare pi:grok-4.7 r1: values_differ (5/5 rows, 16 queries, 164s, $0.0976)
+    no declared column matches sprees on the paired rows
+[12/160] h06v3/terse dialect pi:gpt-5.6-luna r1: columns_differ (5/5 rows, 13 queries, 59s, $0.0051)
+    got 5 columns ['supplier_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[13/160] h02v3/terse bare pi:gpt-5.6-luna r2: values_differ (5/5 rows, 10 queries, 41s, $0.0035)
+    no declared column matches sprees on the paired rows
+[14/160] h02v3/terse dialect pi:gpt-5.6-luna r2: values_differ (5/5 rows, 10 queries, 44s, $0.0040)
+    no declared column matches sprees on the paired rows
+[15/160] h04v3/terse dialect pi:grok-4.7 r1: rows_differ [not submitted; graded last_query] (1/5 rows, 21 queries, 198s, $0.1232)
+    got 1 rows, expected 5
+[16/160] h03v3/terse dialect pi:grok-4.7 r2: harness_error (0/25 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[17/160] h06v3/terse bare pi:grok-4.7 r1: rows_differ [not submitted; graded last_query] (1/5 rows, 27 queries, 202s, $0.1038)
+    got 1 rows, expected 5
+[18/160] h03v3/terse bare pi:gpt-5.6-luna r2: extra_columns (25/25 rows, 9 queries, 38s, $0.0032)
+[19/160] h02v3/terse dialect pi:grok-4.7 r2: values_differ (5/5 rows, 19 queries, 111s, $0.1196)
+    no declared column matches sprees on the paired rows
+[20/160] h03v3/terse dialect pi:gpt-5.6-luna r2: extra_columns (25/25 rows, 10 queries, 42s, $0.0040)
+[21/160] h04v3/terse bare pi:grok-4.7 r1: extra_columns (5/5 rows, 21 queries, 247s, $0.1637)
+[22/160] h03v3/terse bare pi:grok-4.7 r2: extra_columns (25/25 rows, 11 queries, 114s, $0.0679)
+[23/160] h04v3/terse bare pi:gpt-5.6-luna r2: extra_columns (5/5 rows, 10 queries, 57s, $0.0046)
+[24/160] h04v3/terse dialect pi:gpt-5.6-luna r2: extra_columns (5/5 rows, 13 queries, 56s, $0.0052)
+[25/160] h06v3/terse bare pi:gpt-5.6-luna r2: extra_columns (5/5 rows, 12 queries, 62s, $0.0052)
+[26/160] h02v3/terse bare pi:grok-4.7 r2: values_differ (5/5 rows, 25 queries, 223s, $0.1242)
+    no declared column matches sprees on the paired rows
+[27/160] h06v3/terse dialect pi:gpt-5.6-luna r2: columns_differ (5/5 rows, 12 queries, 62s, $0.0052)
+    got 5 columns ['supplier', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[28/160] h02v3/terse bare pi:gpt-5.6-luna r3: values_differ (5/5 rows, 8 queries, 37s, $0.0030)
+    no declared column matches sprees on the paired rows
+[29/160] h06v3/terse dialect pi:grok-4.7 r1: values_differ (5/5 rows, 47 queries, 326s, $0.5710)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[30/160] h04v3/terse bare pi:grok-4.7 r2: extra_columns (5/5 rows, 22 queries, 192s, $0.1895)
+[31/160] h06v3/terse bare pi:grok-4.7 r2: columns_differ (5/5 rows, 34 queries, 170s, $0.2821)
+    got 2 columns ['s_suppkey', 's_name'], expected 1 ['supplier']
+[32/160] h02v3/terse dialect pi:gpt-5.6-luna r3: values_differ (5/5 rows, 11 queries, 54s, $0.0044)
+    no declared column matches sprees on the paired rows
+[33/160] h02v3/terse bare pi:grok-4.7 r3: values_differ (5/5 rows, 23 queries, 130s, $0.1011)
+    no declared column matches sprees on the paired rows
+[34/160] h03v3/terse bare pi:gpt-5.6-luna r3: extra_columns (25/25 rows, 8 queries, 47s, $0.0039)
+[35/160] h03v3/terse dialect pi:gpt-5.6-luna r3: extra_columns (25/25 rows, 8 queries, 38s, $0.0031)
+[36/160] h04v3/terse bare pi:gpt-5.6-luna r3: extra_columns (5/5 rows, 9 queries, 48s, $0.0045)
+[37/160] h02v3/terse dialect pi:grok-4.7 r3: values_differ (5/5 rows, 17 queries, 155s, $0.0979)
+    no declared column matches sprees on the paired rows
+[38/160] h03v3/terse bare pi:grok-4.7 r3: exact (25/25 rows, 14 queries, 143s, $0.0911)
+[39/160] h03v3/terse dialect pi:grok-4.7 r3: exact (25/25 rows, 11 queries, 116s, $0.0578)
+[40/160] h04v3/terse dialect pi:gpt-5.6-luna r3: extra_columns (5/5 rows, 12 queries, 49s, $0.0040)
+[41/160] h04v3/terse dialect pi:grok-4.7 r2: extra_columns (5/5 rows, 52 queries, 324s, $0.4791)
+[42/160] h06v3/terse dialect pi:grok-4.7 r2: values_differ (5/5 rows, 27 queries, 287s, $0.2460)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[43/160] h06v3/terse bare pi:gpt-5.6-luna r3: columns_differ (5/5 rows, 12 queries, 52s, $0.0043)
+    got 3 columns ['supplier', 'country', 'rank_improvement'], expected 1 ['supplier']
+[44/160] h04v3/terse bare pi:grok-4.7 r3: extra_columns (5/5 rows, 17 queries, 150s, $0.1378)
+[45/160] h02v3/terse bare pi:grok-4.7 r4: rows_differ [not submitted; graded last_query] (1/5 rows, 10 queries, 36s, $0.0144)
+    got 1 rows, expected 5
+[46/160] h06v3/terse dialect pi:gpt-5.6-luna r3: extra_columns (5/5 rows, 11 queries, 63s, $0.0065)
+[47/160] h02v3/terse bare pi:gpt-5.6-luna r4: extra_columns (5/5 rows, 8 queries, 44s, $0.0040)
+[48/160] h02v3/terse dialect pi:gpt-5.6-luna r4: values_differ (5/5 rows, 10 queries, 39s, $0.0033)
+    no declared column matches sprees on the paired rows
+[49/160] h03v3/terse bare pi:gpt-5.6-luna r4: extra_columns (25/25 rows, 8 queries, 37s, $0.0035)
+[50/160] h02v3/terse dialect pi:grok-4.7 r4: values_differ (5/5 rows, 19 queries, 83s, $0.1028)
+    no declared column matches sprees on the paired rows
+[51/160] h03v3/terse bare pi:grok-4.7 r4: exact (25/25 rows, 11 queries, 67s, $0.0703)
+[52/160] h03v3/terse dialect pi:gpt-5.6-luna r4: extra_columns (25/25 rows, 8 queries, 32s, $0.0026)
+[53/160] h04v3/terse dialect pi:grok-4.7 r4: rows_differ [not submitted; graded last_query] (3/5 rows, 6 queries, 10s, $0.0047)
+    got 3 rows, expected 5
+[54/160] h03v3/terse dialect pi:grok-4.7 r4: extra_columns (25/25 rows, 10 queries, 67s, $0.0789)
+[55/160] h04v3/terse bare pi:grok-4.7 r4: missing_columns [not submitted; graded last_query] (5/5 rows, 9 queries, 44s, $0.0133)
+    matches r_name->region; missing ['orders', 'p90_order_size']
+[56/160] h04v3/terse bare pi:gpt-5.6-luna r4: extra_columns (5/5 rows, 9 queries, 46s, $0.0038)
+[57/160] h04v3/terse dialect pi:gpt-5.6-luna r4: extra_columns (5/5 rows, 9 queries, 58s, $0.0053)
+[58/160] h06v3/terse bare pi:gpt-5.6-luna r4: extra_columns (5/5 rows, 10 queries, 50s, $0.0041)
+[59/160] h06v3/terse dialect pi:gpt-5.6-luna r4: columns_differ (5/5 rows, 10 queries, 42s, $0.0041)
+    got 5 columns ['supplier_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[60/160] h06v3/terse dialect pi:grok-4.7 r3: values_differ (5/5 rows, 19 queries, 230s, $0.1532)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[61/160] h02v3/terse bare pi:gpt-5.6-luna r5: values_differ (5/5 rows, 6 queries, 45s, $0.0040)
+    no declared column matches sprees on the paired rows
+[62/160] h02v3/terse dialect pi:gpt-5.6-luna r5: values_differ (5/5 rows, 9 queries, 41s, $0.0038)
+    no declared column matches sprees on the paired rows
+[63/160] h06v3/terse bare pi:grok-4.7 r3: values_differ (5/5 rows, 29 queries, 295s, $0.2055)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[64/160] h02v3/terse bare pi:grok-4.7 r5: values_differ (5/5 rows, 13 queries, 94s, $0.0711)
+    no declared column matches sprees on the paired rows
+[65/160] h04v3/terse dialect pi:grok-4.7 r3: extra_columns (5/5 rows, 36 queries, 382s, $0.3422)
+[66/160] h06v3/terse bare pi:grok-4.7 r4: rows_differ [not submitted; graded last_query] (1/5 rows, 21 queries, 167s, $0.1150)
+    got 1 rows, expected 5
+[67/160] h02v3/terse dialect pi:grok-4.7 r5: rows_differ [not submitted; graded last_query] (35/5 rows, 19 queries, 100s, $0.0664)
+    got 35 rows, expected 5
+[68/160] h04v3/terse dialect pi:grok-4.7 r5: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[69/160] h03v3/terse bare pi:gpt-5.6-luna r5: extra_columns (25/25 rows, 11 queries, 49s, $0.0041)
+[70/160] h06v3/terse bare pi:grok-4.7 r5: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[71/160] h06v3/terse dialect pi:grok-4.7 r4: rows_differ [not submitted; graded last_query] (10/5 rows, 27 queries, 162s, $0.1303)
+    got 10 rows, expected 5
+[72/160] h03v3/terse dialect pi:gpt-5.6-luna r5: extra_columns (25/25 rows, 7 queries, 42s, $0.0036)
+[73/160] h04v3/terse bare pi:grok-4.7 r5: rows_differ [not submitted; graded last_query] (34/5 rows, 10 queries, 32s, $0.0163)
+    got 34 rows, expected 5
+[74/160] h03v3/terse dialect pi:grok-4.7 r5: sql_error (0/25 rows, 11 queries, 63s, $0.0498)
+    Binder Error: Referenced table "c" not found!
+[75/160] h02v3/terse bare pi:grok-4.7 r6: rows_differ [not submitted; graded last_query] (8/5 rows, 1 queries, 8s, $0.0025)
+    got 8 rows, expected 5
+[76/160] h02v3/terse dialect pi:grok-4.7 r6: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[77/160] h03v3/terse bare pi:grok-4.7 r5: missing_columns [not submitted; graded last_query] (25/25 rows, 17 queries, 103s, $0.0514)
+    matches country->nation, customers_for_half->customers_for_half; missing ['customers', 'share_covered']
+[78/160] h03v3/terse bare pi:grok-4.7 r6: harness_error (0/25 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[79/160] h04v3/terse bare pi:gpt-5.6-luna r5: extra_columns (5/5 rows, 7 queries, 41s, $0.0038)
+[80/160] h03v3/terse dialect pi:grok-4.7 r6: harness_error (0/25 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[81/160] h04v3/terse dialect pi:gpt-5.6-luna r5: extra_columns (5/5 rows, 8 queries, 55s, $0.0041)
+[82/160] h04v3/terse bare pi:grok-4.7 r6: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[83/160] h06v3/terse dialect pi:gpt-5.6-luna r5: columns_differ (5/5 rows, 9 queries, 57s, $0.0049)
+    got 5 columns ['supplier_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[84/160] h04v3/terse dialect pi:grok-4.7 r6: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[85/160] h02v3/terse bare pi:gpt-5.6-luna r6: values_differ (5/5 rows, 9 queries, 49s, $0.0043)
+    no declared column matches sprees on the paired rows
+[86/160] h03v3/terse bare pi:gpt-5.6-luna r6: extra_columns (25/25 rows, 10 queries, 47s, $0.0038)
+[87/160] h03v3/terse dialect pi:gpt-5.6-luna r6: extra_columns (25/25 rows, 9 queries, 40s, $0.0032)
+[88/160] h02v3/terse dialect pi:gpt-5.6-luna r6: values_differ (5/5 rows, 11 queries, 52s, $0.0045)
+    no declared column matches sprees on the paired rows
+[89/160] h06v3/terse dialect pi:grok-4.7 r6: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[90/160] h06v3/terse bare pi:gpt-5.6-luna r5: columns_differ (5/5 rows, 12 queries, 76s, $0.0063)
+    got 3 columns ['supplier_name', 'country', 'ranking_improvement'], expected 1 ['supplier']
+[91/160] h02v3/terse bare pi:grok-4.7 r7: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[92/160] h02v3/terse dialect pi:grok-4.7 r7: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[93/160] h06v3/terse dialect pi:grok-4.7 r5: rows_differ [not submitted; graded last_query] (1/5 rows, 8 queries, 79s, $0.0113)
+    got 1 rows, expected 5
+[94/160] h03v3/terse bare pi:grok-4.7 r7: harness_error (0/25 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[95/160] h06v3/terse bare pi:grok-4.7 r6: columns_differ [not submitted; graded last_query] (5/5 rows, 6 queries, 17s, $0.0045)
+    got 6 columns ['column_name', 'column_type', 'null', 'key', 'default', 'extra'], expected 5 ['supplier', 'nation', 'rank_1995', 'rank_1996', 'improvement']
+[96/160] h04v3/terse bare pi:gpt-5.6-luna r6: extra_columns (5/5 rows, 11 queries, 56s, $0.0049)
+[97/160] h04v3/terse dialect pi:gpt-5.6-luna r6: extra_columns (5/5 rows, 9 queries, 44s, $0.0042)
+[98/160] h04v3/terse bare pi:grok-4.7 r7: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[99/160] h03v3/terse bare pi:gpt-5.6-luna r7: extra_columns (25/25 rows, 11 queries, 45s, $0.0038)
+[100/160] h02v3/terse bare pi:gpt-5.6-luna r7: values_differ (5/5 rows, 13 queries, 57s, $0.0046)
+    no declared column matches sprees on the paired rows
+[101/160] h06v3/terse dialect pi:gpt-5.6-luna r6: columns_differ (5/5 rows, 12 queries, 70s, $0.0067)
+    got 3 columns ['supplier', 'country', 'rank_improvement'], expected 1 ['supplier']
+[102/160] h06v3/terse bare pi:gpt-5.6-luna r6: columns_differ (5/5 rows, 11 queries, 74s, $0.0057)
+    got 5 columns ['supplier_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[103/160] h03v3/terse dialect pi:gpt-5.6-luna r7: extra_columns (25/25 rows, 10 queries, 38s, $0.0037)
+[104/160] h06v3/terse dialect pi:grok-4.7 r7: harness_error (0/5 rows, 0 queries, 0s, $0.0000)
+    The model is currently at capacity due to high demand. Please try again in a few minutes, or use a higher service tier for priority processing: https://docs.x.ai/developers/advanced-api-usage/priority-processing
+[105/160] h02v3/terse dialect pi:gpt-5.6-luna r7: values_differ (5/5 rows, 10 queries, 82s, $0.0054)
+    no declared column matches sprees on the paired rows
+[106/160] h04v3/terse bare pi:gpt-5.6-luna r7: extra_columns (5/5 rows, 8 queries, 54s, $0.0041)
+[107/160] h04v3/terse dialect pi:gpt-5.6-luna r7: values_differ (5/5 rows, 8 queries, 45s, $0.0036)
+    no declared column matches p90_order_size on the paired rows
+[108/160] h04v3/terse dialect pi:grok-4.7 r7: rows_differ [not submitted; graded last_query] (36/5 rows, 12 queries, 68s, $0.0280)
+    got 36 rows, expected 5
+[109/160] h06v3/terse bare pi:gpt-5.6-luna r7: columns_differ (5/5 rows, 12 queries, 59s, $0.0049)
+    got 5 columns ['supplier_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[110/160] h02v3/terse bare pi:gpt-5.6-luna r8: values_differ (5/5 rows, 9 queries, 49s, $0.0043)
+    no declared column matches sprees on the paired rows
+[111/160] h06v3/terse dialect pi:gpt-5.6-luna r7: extra_columns (5/5 rows, 13 queries, 74s, $0.0069)
+[112/160] h02v3/terse dialect pi:gpt-5.6-luna r8: values_differ (5/5 rows, 9 queries, 47s, $0.0040)
+    no declared column matches sprees on the paired rows
+[113/160] h03v3/terse bare pi:gpt-5.6-luna r8: extra_columns (25/25 rows, 8 queries, 40s, $0.0032)
+[114/160] h04v3/terse bare pi:grok-4.7 r8: rows_differ [not submitted; graded last_query] (8/5 rows, 1 queries, 6s, $0.0026)
+    got 8 rows, expected 5
+[115/160] h02v3/terse bare pi:grok-4.7 r8: values_differ (5/5 rows, 19 queries, 112s, $0.1086)
+    no declared column matches sprees on the paired rows
+[116/160] h03v3/terse bare pi:grok-4.7 r8: extra_columns (25/25 rows, 17 queries, 66s, $0.0742)
+[117/160] h03v3/terse dialect pi:gpt-5.6-luna r8: extra_columns (25/25 rows, 8 queries, 31s, $0.0028)
+[118/160] h03v3/terse dialect pi:grok-4.7 r8: exact (25/25 rows, 7 queries, 58s, $0.0591)
+[119/160] h02v3/terse dialect pi:grok-4.7 r8: values_differ (5/5 rows, 20 queries, 125s, $0.1306)
+    no declared column matches sprees on the paired rows
+[120/160] h04v3/terse bare pi:gpt-5.6-luna r8: extra_columns (5/5 rows, 7 queries, 44s, $0.0039)
+[121/160] h03v3/terse dialect pi:grok-4.7 r7: values_differ (25/25 rows, 19 queries, 220s, $0.1497)
+    no declared column matches customers_for_half on the paired rows
+[122/160] h06v3/terse bare pi:grok-4.7 r7: values_differ (5/5 rows, 24 queries, 174s, $0.2200)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[123/160] h04v3/terse dialect pi:gpt-5.6-luna r8: extra_columns (5/5 rows, 10 queries, 50s, $0.0040)
+[124/160] h06v3/terse bare pi:gpt-5.6-luna r8: extra_columns (5/5 rows, 7 queries, 48s, $0.0050)
+[125/160] h02v3/terse bare pi:gpt-5.6-luna r9: values_differ (5/5 rows, 7 queries, 41s, $0.0038)
+    no declared column matches sprees on the paired rows
+[126/160] h06v3/terse dialect pi:gpt-5.6-luna r8: columns_differ (5/5 rows, 12 queries, 54s, $0.0056)
+    got 3 columns ['supplier_name', 'country', 'rank_improvement'], expected 1 ['supplier']
+[127/160] h02v3/terse dialect pi:gpt-5.6-luna r9: values_differ (5/5 rows, 12 queries, 57s, $0.0045)
+    no declared column matches sprees on the paired rows
+[128/160] h03v3/terse bare pi:gpt-5.6-luna r9: extra_columns (25/25 rows, 8 queries, 44s, $0.0038)
+[129/160] h02v3/terse bare pi:grok-4.7 r9: values_differ (5/5 rows, 19 queries, 116s, $0.1162)
+    no declared column matches sprees on the paired rows
+[130/160] h03v3/terse bare pi:grok-4.7 r9: values_differ (25/25 rows, 11 queries, 70s, $0.0741)
+    no declared column matches customers_for_half on the paired rows
+[131/160] h04v3/terse dialect pi:grok-4.7 r8: extra_columns (5/5 rows, 32 queries, 162s, $0.2759)
+[132/160] h02v3/terse dialect pi:grok-4.7 r9: values_differ (5/5 rows, 22 queries, 116s, $0.1010)
+    no declared column matches sprees on the paired rows
+[133/160] h03v3/terse dialect pi:gpt-5.6-luna r9: extra_columns (25/25 rows, 11 queries, 47s, $0.0039)
+[134/160] h04v3/terse bare pi:gpt-5.6-luna r9: extra_columns (5/5 rows, 10 queries, 47s, $0.0040)
+[135/160] h04v3/terse dialect pi:gpt-5.6-luna r9: extra_columns (5/5 rows, 8 queries, 44s, $0.0040)
+[136/160] h03v3/terse dialect pi:grok-4.7 r9: values_differ (25/25 rows, 15 queries, 113s, $0.1360)
+    no declared column matches customers_for_half on the paired rows
+[137/160] h06v3/terse bare pi:grok-4.7 r8: values_differ (5/5 rows, 24 queries, 235s, $0.3008)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[138/160] h06v3/terse bare pi:gpt-5.6-luna r9: columns_differ (5/5 rows, 11 queries, 50s, $0.0047)
+    got 3 columns ['supplier_name', 'country', 'rank_improvement'], expected 1 ['supplier']
+[139/160] h06v3/terse dialect pi:gpt-5.6-luna r9: extra_columns (5/5 rows, 10 queries, 66s, $0.0065)
+[140/160] h04v3/terse bare pi:grok-4.7 r9: extra_columns (5/5 rows, 23 queries, 145s, $0.2324)
+[141/160] h02v3/terse bare pi:gpt-5.6-luna r10: values_differ (5/5 rows, 9 queries, 48s, $0.0039)
+    no declared column matches sprees on the paired rows
+[142/160] h06v3/terse dialect pi:grok-4.7 r9: values_differ (5/5 rows, 23 queries, 101s, $0.1705)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[143/160] h06v3/terse dialect pi:grok-4.7 r8: values_differ (5/5 rows, 45 queries, 281s, $0.4312)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[144/160] h04v3/terse dialect pi:grok-4.7 r9: extra_columns (5/5 rows, 27 queries, 156s, $0.3069)
+[145/160] h02v3/terse bare pi:grok-4.7 r10: values_differ (5/5 rows, 16 queries, 87s, $0.0930)
+    no declared column matches sprees on the paired rows
+[146/160] h06v3/terse bare pi:grok-4.7 r9: values_differ (5/5 rows, 33 queries, 146s, $0.2637)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[147/160] h03v3/terse bare pi:gpt-5.6-luna r10: extra_columns (25/25 rows, 7 queries, 34s, $0.0030)
+[148/160] h03v3/terse bare pi:grok-4.7 r10: extra_columns (25/25 rows, 9 queries, 42s, $0.0602)
+[149/160] h02v3/terse dialect pi:gpt-5.6-luna r10: values_differ (5/5 rows, 10 queries, 52s, $0.0037)
+    no declared column matches sprees on the paired rows
+[150/160] h03v3/terse dialect pi:gpt-5.6-luna r10: extra_columns (25/25 rows, 13 queries, 48s, $0.0046)
+[151/160] h02v3/terse dialect pi:grok-4.7 r10: values_differ (5/5 rows, 19 queries, 83s, $0.1267)
+    no declared column matches sprees on the paired rows
+[152/160] h04v3/terse bare pi:gpt-5.6-luna r10: extra_columns (5/5 rows, 11 queries, 53s, $0.0046)
+[153/160] h04v3/terse dialect pi:gpt-5.6-luna r10: extra_columns (5/5 rows, 13 queries, 53s, $0.0052)
+[154/160] h06v3/terse bare pi:gpt-5.6-luna r10: columns_differ (5/5 rows, 8 queries, 49s, $0.0043)
+    got 5 columns ['s_name', 'country', 'rank_1995', 'rank_1996', 'rank_improvement'], expected 1 ['supplier']
+[155/160] h03v3/terse dialect pi:grok-4.7 r10: extra_columns (25/25 rows, 14 queries, 112s, $0.0617)
+[156/160] h06v3/terse dialect pi:gpt-5.6-luna r10: columns_differ (5/5 rows, 11 queries, 57s, $0.0048)
+    got 3 columns ['supplier_name', 'country', 'rank_improvement'], expected 1 ['supplier']
+[157/160] h06v3/terse bare pi:grok-4.7 r10: values_differ (5/5 rows, 26 queries, 104s, $0.2219)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[158/160] h06v3/terse dialect pi:grok-4.7 r10: values_differ (5/5 rows, 27 queries, 163s, $0.2207)
+    first diff at row 2: got ('Supplier#000000706',) expected ('Supplier#000000089',)
+[159/160] h04v3/terse bare pi:grok-4.7 r10: values_differ (5/5 rows, 30 queries, 215s, $0.2982)
+    no declared column matches p90_order_size on the paired rows
+[160/160] h04v3/terse dialect pi:grok-4.7 r10: extra_columns (5/5 rows, 32 queries, 215s, $0.3363)
+
+h02v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         1/10       8.8       46    $0.0039
+  bare   pi:grok-4.7              0/9      15.8      112    $0.0810
+  dialect pi:gpt-5.6-luna         1/10      10.0       50    $0.0041
+  dialect pi:grok-4.7              0/8      19.4      113    $0.1096
+
+h03v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna        10/10       8.7       42    $0.0035
+  bare   pi:grok-4.7              6/8      12.2       68    $0.0671
+  dialect pi:gpt-5.6-luna        10/10       9.1       39    $0.0035
+  dialect pi:grok-4.7              4/8      12.2       95    $0.0784
+
+h04v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         9/10       9.3       50    $0.0043
+  bare   pi:grok-4.7              4/8      16.6      147    $0.1317
+  dialect pi:gpt-5.6-luna         8/10      10.1       51    $0.0046
+  dialect pi:grok-4.7              5/8      27.2      180    $0.2370
+
+h06v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         3/10      10.7       55    $0.0050
+  bare   pi:grok-4.7              0/9      24.9      170    $0.1908
+  dialect pi:gpt-5.6-luna         3/10      11.3       61    $0.0056
+  dialect pi:grok-4.7              0/8      27.9      196    $0.2418
+
+64/146 correct; misses by verdict: {'values_differ': 51, 'columns_differ': 16, 'rows_differ': 12, 'missing_columns': 2, 'sql_error': 1}
+left out 14 harness errors (provider failures, crashes); `resume` re-runs provider failures
+never called submit_sql, graded anyway for diagnosis (never counted correct): {'last_query': 16}

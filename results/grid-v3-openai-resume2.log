@@ -1,0 +1,330 @@
+batch 20261101-161536-grid-v3-openai: 7140 planned, re-running 19 (0 never finished, 19 provider failures), 4 parallel
+[1/19] q19v3/spec bare pi:gpt-6.1-terra r1: exact (1/1 rows, 3 queries, 21s, $0.0059)
+[2/19] n02v3/stakeholder bare pi:gpt-6-astra r2: extra_columns (5/5 rows, 6 queries, 26s, $0.0655)
+[3/19] q18v3/spec bare pi:gpt-6-astra r2: extra_columns (5/5 rows, 4 queries, 36s, $0.0635)
+[4/19] q04v3/stakeholder bare pi:gpt-5.6-sol r4: extra_columns (5/5 rows, 4 queries, 23s, $0.0327)
+[5/19] h05v3/stakeholder bare pi:gpt-5.6-luna r3: extra_columns (30/30 rows, 10 queries, 57s, $0.0038)
+[6/19] h03v3/terse bare pi:gpt-5.6-luna r4: extra_columns (25/25 rows, 6 queries, 34s, $0.0029)
+[7/19] h06v3/terse bare pi:gpt-6-astra r4: columns_differ (5/5 rows, 5 queries, 32s, $0.0764)
+    got 6 columns ['supplier_id', 'supplier_name', 'country', 'rank_1995', 'rank_1996', 'ranking_improvement'], expected 1 ['supplier']
+[8/19] q05v3/terse bare pi:gpt-5.6-luna r5: extra_columns (5/5 rows, 10 queries, 35s, $0.0024)
+[9/19] q06v3/stakeholder bare pi:gpt-5.6-luna r6: values_differ (1/1 rows, 3 queries, 21s, $0.0014)
+    first diff at row 0: got (985874.3574,) expected (11803420.2534,)
+[10/19] n04v3/stakeholder bare pi:gpt-5.6-luna r5: extra_columns (12/12 rows, 5 queries, 32s, $0.0022)
+[11/19] q03v3/stakeholder bare pi:gpt-5.6-terra r6: extra_columns (10/10 rows, 5 queries, 29s, $0.0209)
+[12/19] n01v3/spec bare pi:gpt-6-astra r6: extra_columns (5/5 rows, 4 queries, 24s, $0.0496)
+[13/19] n05v3/spec bare pi:gpt-5.6-luna r6: extra_columns (5/5 rows, 3 queries, 19s, $0.0014)
+[14/19] n02v3/spec bare pi:gpt-6.1-sol r6: extra_columns (5/5 rows, 5 queries, 20s, $0.0099)
+[15/19] h04v3/stakeholder bare pi:gpt-6.1-sol r6: extra_columns (5/5 rows, 7 queries, 39s, $0.0183)
+[16/19] n01v3/terse bare pi:gpt-5.6-luna r10: extra_columns (5/5 rows, 5 queries, 28s, $0.0020)
+[17/19] h03v3/spec bare pi:gpt-6.1-terra r10: extra_columns (25/25 rows, 5 queries, 19s, $0.0065)
+[18/19] h03v3/stakeholder bare pi:gpt-6.1-sol r9: extra_columns (25/25 rows, 6 queries, 40s, $0.0200)
+[19/19] h06v3/stakeholder bare pi:gpt-5.6-sol r8: extra_columns (5/5 rows, 5 queries, 52s, $0.0559)
+
+h01v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          4/10         10/10         10/10       5.4       20    $0.0023
+  bare   pi:gpt-5.6-sol           5/10         10/10         10/10       4.6       20    $0.0373
+  bare   pi:gpt-5.6-terra         4/10         10/10         10/10       4.6       23    $0.0247
+  bare   pi:gpt-6-astra           0/10         10/10         10/10       2.3       18    $0.0582
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       2.5       11    $0.0007
+  bare   pi:gpt-6.1-sol           0/10         10/10         10/10       2.6       17    $0.0128
+  bare   pi:gpt-6.1-terra         0/10         10/10         10/10       3.1       11    $0.0058
+
+h02v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          1/10         10/10         10/10       6.2       22    $0.0033
+  bare   pi:gpt-5.6-sol           0/10         10/10         10/10       4.7       25    $0.0513
+  bare   pi:gpt-5.6-terra         2/10         10/10         10/10       4.3       32    $0.0319
+  bare   pi:gpt-6-astra           4/10         10/10         10/10       3.0       23    $0.0692
+  bare   pi:gpt-6-luna            0/10         10/10          7/10       3.1       15    $0.0009
+  bare   pi:gpt-6.1-sol           3/10         10/10         10/10       3.1       23    $0.0142
+  bare   pi:gpt-6.1-terra         3/10         10/10         10/10       4.2       13    $0.0071
+
+h03v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       7.4       27    $0.0034
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       6.2       26    $0.0531
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       6.7       42    $0.0334
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       5.1       25    $0.0815
+  bare   pi:gpt-6-luna            9/10         10/10         10/10       5.1       13    $0.0009
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       5.7       28    $0.0188
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       6.2       13    $0.0076
+
+h04v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          9/10         10/10         10/10       8.8       26    $0.0038
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       8.5       30    $0.0608
+  bare   pi:gpt-5.6-terra         1/10         10/10         10/10       8.5       41    $0.0338
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       6.8       29    $0.0913
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       6.0       15    $0.0009
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       7.1       30    $0.0182
+  bare   pi:gpt-6.1-terra         9/10         10/10         10/10       6.6       13    $0.0077
+
+h05v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          5/10          9/10          9/10       7.6       26    $0.0035
+  bare   pi:gpt-5.6-sol           9/10         10/10         10/10       7.3       28    $0.0578
+  bare   pi:gpt-5.6-terra         3/10          9/10         10/10       7.4       39    $0.0362
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       5.7       25    $0.0823
+  bare   pi:gpt-6-luna            0/10          9/10          9/10       5.9       16    $0.0010
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       5.7       25    $0.0172
+  bare   pi:gpt-6.1-terra         7/10         10/10         10/10       6.9       15    $0.0076
+
+h06v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          2/10          8/10         10/10       7.8       22    $0.0034
+  bare   pi:gpt-5.6-sol           2/10         10/10         10/10       6.5       29    $0.0630
+  bare   pi:gpt-5.6-terra         1/10          4/10         10/10       7.1       38    $0.0392
+  bare   pi:gpt-6-astra           0/10         10/10         10/10       4.3       21    $0.0712
+  bare   pi:gpt-6-luna            0/10          5/10         10/10       4.7       15    $0.0009
+  bare   pi:gpt-6.1-sol           0/10         10/10         10/10       4.5       22    $0.0163
+  bare   pi:gpt-6.1-terra         0/10         10/10         10/10       4.8       13    $0.0071
+
+n01v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       5.7       15    $0.0020
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       5.7       17    $0.0341
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       4.9       20    $0.0194
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       4.0       17    $0.0575
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       4.0       11    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       4.0       17    $0.0122
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       4.0       11    $0.0059
+
+n02v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10          9/10       6.6       17    $0.0018
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       7.1       20    $0.0378
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       5.9       21    $0.0204
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       5.7       19    $0.0677
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       5.2       11    $0.0006
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       5.7       20    $0.0136
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       5.7       11    $0.0060
+
+n03v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       6.9       15    $0.0021
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       7.0       19    $0.0412
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       6.7       25    $0.0220
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       6.0       19    $0.0706
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       6.0       11    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       6.0       19    $0.0136
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       7.4       11    $0.0069
+
+n04v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10          9/10       4.3       17    $0.0021
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       3.4       18    $0.0348
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       3.0       21    $0.0198
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       2.0       17    $0.0583
+  bare   pi:gpt-6-luna            9/10         10/10          9/10       2.0       11    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       2.0       15    $0.0117
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       2.0       11    $0.0053
+
+n05v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          5/10          9/10         10/10       4.4       14    $0.0017
+  bare   pi:gpt-5.6-sol           8/10         10/10         10/10       4.2       18    $0.0345
+  bare   pi:gpt-5.6-terra         5/10         10/10         10/10       3.6       22    $0.0189
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.0       18    $0.0586
+  bare   pi:gpt-6-luna            7/10         10/10         10/10       3.0       10    $0.0006
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.0       17    $0.0114
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       3.4       10    $0.0053
+
+n06v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10          6/10          8/10       4.8       20    $0.0021
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       4.7       19    $0.0387
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       4.2       24    $0.0231
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.0       20    $0.0663
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       3.1       12    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.0       21    $0.0131
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       5.0       11    $0.0065
+
+q01v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       3.3       15    $0.0017
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       2.6       16    $0.0319
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       2.7       20    $0.0192
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       2.0       17    $0.0558
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       2.4       11    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       2.0       18    $0.0114
+  bare   pi:gpt-6.1-terra         9/10         10/10          8/10       2.0       11    $0.0057
+
+q02v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          2/10         10/10         10/10       7.7       20    $0.0028
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       7.7       22    $0.0571
+  bare   pi:gpt-5.6-terra         6/10         10/10         10/10       7.3       24    $0.0273
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       6.1       19    $0.0709
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       6.5       12    $0.0008
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       6.2       19    $0.0144
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       7.0       12    $0.0069
+
+q03v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          3/10         10/10         10/10       6.5       19    $0.0024
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       4.7       17    $0.0330
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       5.0       23    $0.0208
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       4.0       17    $0.0586
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       4.2       12    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       4.0       17    $0.0117
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       4.8       11    $0.0059
+
+q04v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       3.9       13    $0.0015
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       3.7       15    $0.0285
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       3.6       18    $0.0168
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.0       15    $0.0546
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       3.1       13    $0.0006
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.0       15    $0.0108
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       3.0       10    $0.0054
+
+q05v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10      10.4       19    $0.0025
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       8.2       18    $0.0366
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       8.0       24    $0.0216
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       7.0       18    $0.0666
+  bare   pi:gpt-6-luna            9/10          8/10         10/10       7.3       14    $0.0009
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       7.0       17    $0.0124
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       8.3       12    $0.0068
+
+q06v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          1/10          0/10         10/10       5.7       15    $0.0020
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       3.1       14    $0.0270
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       3.5       17    $0.0163
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       2.3       15    $0.0547
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       2.4       10    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       2.3       15    $0.0110
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       3.1       10    $0.0051
+
+q07v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          9/10         10/10         10/10       7.5       17    $0.0023
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       7.0       19    $0.0400
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       7.1       22    $0.0234
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       6.0       18    $0.0647
+  bare   pi:gpt-6-luna           10/10          9/10         10/10       6.0       14    $0.0008
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       6.0       16    $0.0140
+  bare   pi:gpt-6.1-terra         9/10         10/10          9/10       7.6       12    $0.0070
+
+q08v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          3/10         10/10         10/10      11.1       20    $0.0028
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10      10.7       23    $0.0468
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10      10.4       29    $0.0275
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       8.4       19    $0.0736
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       8.6       14    $0.0009
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       8.4       18    $0.0148
+  bare   pi:gpt-6.1-terra         5/10         10/10         10/10       9.0       12    $0.0076
+
+q09v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          7/10         10/10         10/10       8.9       17    $0.0024
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       8.1       18    $0.0404
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       8.3       22    $0.0213
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       7.0       18    $0.0658
+  bare   pi:gpt-6-luna            1/10         10/10         10/10       7.3       13    $0.0008
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       7.0       18    $0.0135
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       8.6       11    $0.0066
+
+q10v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          1/10         10/10         10/10       7.6       20    $0.0028
+  bare   pi:gpt-5.6-sol           2/10         10/10         10/10       6.9       19    $0.0497
+  bare   pi:gpt-5.6-terra         1/10         10/10         10/10       6.9       25    $0.0278
+  bare   pi:gpt-6-astra           5/10         10/10         10/10       4.7       18    $0.0650
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       4.9       11    $0.0007
+  bare   pi:gpt-6.1-sol           5/10         10/10         10/10       4.7       18    $0.0137
+  bare   pi:gpt-6.1-terra         9/10         10/10         10/10       5.2       11    $0.0063
+
+q11v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          3/10         10/10         10/10       8.0       19    $0.0026
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       6.6       21    $0.0424
+  bare   pi:gpt-5.6-terra         3/10         10/10         10/10       6.3       27    $0.0269
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       4.5       20    $0.0614
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       5.0       12    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       4.7       18    $0.0125
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       5.6       11    $0.0058
+
+q12v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10         10/10         10/10       4.5       14    $0.0019
+  bare   pi:gpt-5.6-sol           9/10         10/10         10/10       4.1       16    $0.0334
+  bare   pi:gpt-5.6-terra         2/10         10/10         10/10       4.0       20    $0.0206
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.0       19    $0.0629
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       3.3       12    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.3       19    $0.0129
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       3.0       11    $0.0058
+
+q13v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10          8/10         10/10       4.4       15    $0.0018
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       4.2       18    $0.0323
+  bare   pi:gpt-5.6-terra         5/10         10/10         10/10       4.2       20    $0.0194
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.0       18    $0.0566
+  bare   pi:gpt-6-luna            0/10          9/10         10/10       3.0       11    $0.0006
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.0       18    $0.0115
+  bare   pi:gpt-6.1-terra         2/10         10/10         10/10       3.1       11    $0.0055
+
+q14v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          8/10         10/10         10/10       5.3       15    $0.0018
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       4.1       13    $0.0286
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       4.0       17    $0.0172
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.3       15    $0.0551
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       3.4       11    $0.0006
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.3       15    $0.0112
+  bare   pi:gpt-6.1-terra         8/10          9/10         10/10       4.0       10    $0.0055
+
+q15v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10         10/10         10/10       6.1       14    $0.0020
+  bare   pi:gpt-5.6-sol           5/10         10/10         10/10       4.9       17    $0.0362
+  bare   pi:gpt-5.6-terra         7/10         10/10         10/10       4.9       23    $0.0213
+  bare   pi:gpt-6-astra           9/10         10/10         10/10       3.5       18    $0.0593
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       3.7       11    $0.0007
+  bare   pi:gpt-6.1-sol           9/10         10/10         10/10       3.7       16    $0.0119
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       5.0       11    $0.0059
+
+q16v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10         10/10         10/10       6.8       15    $0.0020
+  bare   pi:gpt-5.6-sol           0/10         10/10         10/10       5.9       18    $0.0413
+  bare   pi:gpt-5.6-terra         0/10          9/10         10/10       5.7       24    $0.0228
+  bare   pi:gpt-6-astra           0/10         10/10         10/10       4.4       18    $0.0599
+  bare   pi:gpt-6-luna            0/10          4/10         10/10       4.6       14    $0.0007
+  bare   pi:gpt-6.1-sol           0/10         10/10         10/10       4.5       17    $0.0125
+  bare   pi:gpt-6.1-terra         0/10         10/10         10/10       5.0       12    $0.0061
+
+q17v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          1/10         10/10         10/10       7.2       17    $0.0024
+  bare   pi:gpt-5.6-sol           4/10         10/10         10/10       5.5       19    $0.0408
+  bare   pi:gpt-5.6-terra         3/10         10/10         10/10       5.1       31    $0.0256
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       3.4       17    $0.0589
+  bare   pi:gpt-6-luna            0/10         10/10          7/10       3.7       14    $0.0008
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       3.5       18    $0.0121
+  bare   pi:gpt-6.1-terra        10/10         10/10          9/10       4.4       11    $0.0059
+
+q18v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10         10/10         10/10       5.2       14    $0.0019
+  bare   pi:gpt-5.6-sol           4/10         10/10         10/10       5.5       17    $0.0381
+  bare   pi:gpt-5.6-terra         0/10         10/10         10/10       5.1       19    $0.0215
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       4.1       19    $0.0635
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       4.1       11    $0.0007
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       4.3       18    $0.0134
+  bare   pi:gpt-6.1-terra         9/10         10/10          9/10       5.3       11    $0.0062
+
+q19v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10          9/10         10/10       6.3       15    $0.0020
+  bare   pi:gpt-5.6-sol           0/10         10/10         10/10       5.3       19    $0.0390
+  bare   pi:gpt-5.6-terra         1/10         10/10         10/10       5.2       20    $0.0232
+  bare   pi:gpt-6-astra           0/10         10/10         10/10       4.0       19    $0.0604
+  bare   pi:gpt-6-luna            0/10         10/10         10/10       4.1       12    $0.0007
+  bare   pi:gpt-6.1-sol           0/10         10/10         10/10       4.0       16    $0.0126
+  bare   pi:gpt-6.1-terra         0/10         10/10         10/10       5.4       11    $0.0061
+
+q20v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          1/10          7/10         10/10      11.0       20    $0.0036
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       9.5       20    $0.0473
+  bare   pi:gpt-5.6-terra         7/10         10/10         10/10       7.9       25    $0.0271
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       6.1       20    $0.0692
+  bare   pi:gpt-6-luna            0/10          9/10         10/10       7.5       14    $0.0009
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       6.3       20    $0.0144
+  bare   pi:gpt-6.1-terra         9/10          1/10         10/10       8.3       13    $0.0074
+
+q21v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         10/10         10/10         10/10       8.9       22    $0.0034
+  bare   pi:gpt-5.6-sol          10/10         10/10         10/10       6.9       23    $0.0475
+  bare   pi:gpt-5.6-terra        10/10         10/10         10/10       6.2       29    $0.0272
+  bare   pi:gpt-6-astra          10/10         10/10         10/10       5.1       21    $0.0664
+  bare   pi:gpt-6-luna           10/10         10/10         10/10       5.6       12    $0.0008
+  bare   pi:gpt-6.1-sol          10/10         10/10         10/10       5.3       21    $0.0143
+  bare   pi:gpt-6.1-terra        10/10         10/10         10/10       6.5       12    $0.0064
+
+q22v3                            terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna          0/10          3/10         10/10       6.6       17    $0.0023
+  bare   pi:gpt-5.6-sol           0/10         10/10         10/10       6.3       19    $0.0434
+  bare   pi:gpt-5.6-terra         0/10          5/10         10/10       4.5       22    $0.0225
+  bare   pi:gpt-6-astra           0/10         10/10         10/10       3.8       21    $0.0681
+  bare   pi:gpt-6-luna            0/10          1/10         10/10       3.6       15    $0.0008
+  bare   pi:gpt-6.1-sol           0/10         10/10         10/10       3.9       18    $0.0132
+  bare   pi:gpt-6.1-terra         0/10         10/10         10/10       5.0       12    $0.0062
+
+6235/7140 correct; misses by verdict: {'rows_differ': 433, 'values_differ': 370, 'columns_differ': 91, 'sql_error': 10, 'missing_columns': 1}

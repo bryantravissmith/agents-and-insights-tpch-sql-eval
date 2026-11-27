@@ -1,0 +1,478 @@
+batch 20261101-161536-grid-v3-openai: 7140 runs (102 tasks x 7 agents x 1 conditions x 10 repeats), 16 parallel
+[1/7140] q01v3/stakeholder bare pi:gpt-6.1-terra r1: exact (4/4 rows, 2 queries, 18s, $0.0051)
+[2/7140] q01v3/terse bare pi:gpt-6.1-terra r1: extra_columns (4/4 rows, 2 queries, 19s, $0.0049)
+[3/7140] q01v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (4/4 rows, 2 queries, 20s, $0.0524)
+[4/7140] q01v3/terse bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 3 queries, 21s, $0.0007)
+[5/7140] q01v3/terse bare pi:gpt-6-astra r1: extra_columns (4/4 rows, 2 queries, 22s, $0.0623)
+[6/7140] q01v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (4/4 rows, 2 queries, 22s, $0.0015)
+[7/7140] q01v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 2 queries, 23s, $0.0005)
+[8/7140] q01v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (4/4 rows, 2 queries, 24s, $0.0285)
+[9/7140] q01v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 2 queries, 25s, $0.0160)
+[10/7140] q01v3/spec bare pi:gpt-5.6-luna r1: extra_columns (4/4 rows, 2 queries, 25s, $0.0014)
+[11/7140] q01v3/terse bare pi:gpt-6.1-sol r1: extra_columns (4/4 rows, 2 queries, 26s, $0.0105)
+[12/7140] q01v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (4/4 rows, 2 queries, 26s, $0.0106)
+[13/7140] q01v3/terse bare pi:gpt-5.6-luna r1: extra_columns (4/4 rows, 3 queries, 27s, $0.0015)
+[14/7140] q01v3/terse bare pi:gpt-5.6-sol r1: extra_columns (4/4 rows, 3 queries, 31s, $0.0405)
+[15/7140] q01v3/spec bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 2 queries, 17s, $0.0007)
+[16/7140] q01v3/terse bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 4 queries, 38s, $0.0195)
+[17/7140] q01v3/spec bare pi:gpt-6-astra r1: extra_columns (4/4 rows, 2 queries, 17s, $0.0598)
+[18/7140] q01v3/spec bare pi:gpt-6.1-terra r1: extra_columns (4/4 rows, 2 queries, 20s, $0.0082)
+[19/7140] q01v3/spec bare pi:gpt-6.1-sol r1: extra_columns (4/4 rows, 2 queries, 21s, $0.0127)
+[20/7140] q02v3/terse bare pi:gpt-6.1-terra r1: exact (44/44 rows, 6 queries, 17s, $0.0065)
+[21/7140] q02v3/terse bare pi:gpt-6-astra r1: extra_columns (44/44 rows, 6 queries, 18s, $0.0692)
+[22/7140] q01v3/spec bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 3 queries, 44s, $0.0266)
+[23/7140] q02v3/terse bare pi:gpt-6-luna r1: rows_differ (63/44 rows, 6 queries, 21s, $0.0007)
+    got 63 rows, expected 44
+[24/7140] q02v3/terse bare pi:gpt-5.6-luna r1: extra_columns (44/44 rows, 7 queries, 31s, $0.0029)
+[25/7140] q02v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (44/44 rows, 6 queries, 17s, $0.0007)
+[26/7140] q02v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (44/44 rows, 6 queries, 17s, $0.0066)
+[27/7140] q02v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (44/44 rows, 6 queries, 15s, $0.0639)
+[28/7140] q02v3/terse bare pi:gpt-6.1-sol r1: extra_columns (44/44 rows, 7 queries, 34s, $0.0213)
+[29/7140] q02v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (44/44 rows, 8 queries, 34s, $0.0031)
+[30/7140] q02v3/spec bare pi:gpt-6-luna r1: extra_columns (44/44 rows, 7 queries, 16s, $0.0007)
+[31/7140] q02v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (44/44 rows, 6 queries, 27s, $0.0284)
+[32/7140] q02v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (44/44 rows, 7 queries, 33s, $0.0287)
+[33/7140] q02v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (44/44 rows, 6 queries, 27s, $0.0112)
+[34/7140] q02v3/spec bare pi:gpt-5.6-luna r1: extra_columns (44/44 rows, 6 queries, 24s, $0.0020)
+[35/7140] q01v3/spec bare pi:gpt-5.6-sol r1: extra_columns (4/4 rows, 4 queries, 50s, $0.0482)
+[36/7140] q02v3/spec bare pi:gpt-6.1-terra r1: extra_columns (44/44 rows, 6 queries, 17s, $0.0067)
+[37/7140] q02v3/spec bare pi:gpt-6-astra r1: extra_columns (44/44 rows, 6 queries, 15s, $0.0700)
+[38/7140] q02v3/terse bare pi:gpt-5.6-sol r1: extra_columns (44/44 rows, 8 queries, 50s, $0.0814)
+[39/7140] q02v3/terse bare pi:gpt-5.6-terra r1: exact (44/44 rows, 10 queries, 52s, $0.0392)
+[40/7140] q03v3/terse bare pi:gpt-6.1-terra r1: extra_columns (10/10 rows, 4 queries, 13s, $0.0056)
+[41/7140] q02v3/spec bare pi:gpt-6.1-sol r1: extra_columns (44/44 rows, 6 queries, 23s, $0.0107)
+[42/7140] q02v3/spec bare pi:gpt-5.6-terra r1: extra_columns (44/44 rows, 7 queries, 34s, $0.0287)
+[43/7140] q02v3/spec bare pi:gpt-5.6-sol r1: extra_columns (44/44 rows, 7 queries, 36s, $0.0554)
+[44/7140] q03v3/terse bare pi:gpt-6-luna r1: rows_differ (5/10 rows, 4 queries, 18s, $0.0007)
+    got 5 rows, expected 10
+[45/7140] q03v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (10/10 rows, 4 queries, 15s, $0.0007)
+[46/7140] q03v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (10/10 rows, 5 queries, 18s, $0.0015)
+[47/7140] q03v3/terse bare pi:gpt-6.1-sol r1: extra_columns (10/10 rows, 4 queries, 23s, $0.0115)
+[48/7140] q03v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (10/10 rows, 4 queries, 19s, $0.0225)
+[49/7140] q03v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (10/10 rows, 9 queries, 16s, $0.0067)
+[50/7140] q03v3/terse bare pi:gpt-5.6-sol r1: extra_columns (10/10 rows, 5 queries, 30s, $0.0420)
+[51/7140] q03v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (10/10 rows, 4 queries, 14s, $0.0491)
+[52/7140] q03v3/terse bare pi:gpt-5.6-terra r1: extra_columns (10/10 rows, 5 queries, 31s, $0.0240)
+[53/7140] q03v3/terse bare pi:gpt-6-astra r1: extra_columns (10/10 rows, 4 queries, 26s, $0.0642)
+[54/7140] q03v3/spec bare pi:gpt-6-luna r1: extra_columns (10/10 rows, 4 queries, 14s, $0.0006)
+[55/7140] q03v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (10/10 rows, 5 queries, 26s, $0.0206)
+[56/7140] q03v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (10/10 rows, 4 queries, 20s, $0.0148)
+[57/7140] q03v3/spec bare pi:gpt-6.1-terra r1: extra_columns (10/10 rows, 4 queries, 13s, $0.0057)
+[58/7140] q03v3/spec bare pi:gpt-5.6-luna r1: extra_columns (10/10 rows, 5 queries, 23s, $0.0019)
+[59/7140] q03v3/terse bare pi:gpt-5.6-luna r1: columns_differ (10/10 rows, 14 queries, 45s, $0.0041)
+    got 4 columns ['order_id', 'customer_name', 'order_total', 'order_date'], expected 1 ['l_orderkey']
+[60/7140] q03v3/spec bare pi:gpt-5.6-terra r1: extra_columns (10/10 rows, 5 queries, 25s, $0.0171)
+[61/7140] q04v3/terse bare pi:gpt-6.1-terra r1: extra_columns (5/5 rows, 3 queries, 13s, $0.0050)
+[62/7140] q03v3/spec bare pi:gpt-6-astra r1: extra_columns (10/10 rows, 4 queries, 17s, $0.0747)
+[63/7140] q03v3/spec bare pi:gpt-5.6-sol r1: extra_columns (10/10 rows, 5 queries, 28s, $0.0400)
+[64/7140] q03v3/spec bare pi:gpt-6.1-sol r1: extra_columns (10/10 rows, 4 queries, 23s, $0.0099)
+[65/7140] q04v3/terse bare pi:gpt-6-luna r1: extra_columns (5/5 rows, 4 queries, 18s, $0.0009)
+[66/7140] q04v3/terse bare pi:gpt-6-astra r1: extra_columns (5/5 rows, 3 queries, 16s, $0.0641)
+[67/7140] q04v3/terse bare pi:gpt-6.1-sol r1: extra_columns (5/5 rows, 3 queries, 17s, $0.0098)
+[68/7140] q04v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 3 queries, 16s, $0.0014)
+[69/7140] q04v3/terse bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 4 queries, 22s, $0.0018)
+[70/7140] q04v3/terse bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 4 queries, 23s, $0.0326)
+[71/7140] q04v3/terse bare pi:gpt-5.6-terra r1: extra_columns (5/5 rows, 4 queries, 29s, $0.0197)
+[72/7140] q04v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (5/5 rows, 3 queries, 17s, $0.0064)
+[73/7140] q04v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (5/5 rows, 3 queries, 15s, $0.0536)
+[74/7140] q04v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 4 queries, 22s, $0.0278)
+[75/7140] q04v3/spec bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 3 queries, 17s, $0.0013)
+[76/7140] q04v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (5/5 rows, 3 queries, 21s, $0.0007)
+[77/7140] q04v3/spec bare pi:gpt-6.1-terra r1: extra_columns (5/5 rows, 3 queries, 12s, $0.0052)
+[78/7140] q04v3/spec bare pi:gpt-6-astra r1: extra_columns (5/5 rows, 3 queries, 12s, $0.0453)
+[79/7140] q04v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (5/5 rows, 3 queries, 20s, $0.0103)
+[80/7140] q04v3/spec bare pi:gpt-6-luna r1: extra_columns (5/5 rows, 3 queries, 14s, $0.0005)
+[81/7140] q04v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (5/5 rows, 4 queries, 28s, $0.0167)
+[82/7140] q04v3/spec bare pi:gpt-5.6-terra r1: extra_columns (5/5 rows, 3 queries, 15s, $0.0139)
+[83/7140] q05v3/stakeholder bare pi:gpt-6-luna r1: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[84/7140] q05v3/stakeholder bare pi:gpt-6.1-terra r1: harness_error (0/5 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[85/7140] q04v3/spec bare pi:gpt-6.1-sol r1: extra_columns (5/5 rows, 3 queries, 15s, $0.0073)
+[86/7140] q05v3/stakeholder bare pi:gpt-6.1-sol r1: harness_error (0/5 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[87/7140] q05v3/stakeholder bare pi:gpt-6-astra r1: harness_error (0/5 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[88/7140] q05v3/terse bare pi:gpt-6-astra r1: harness_error [not submitted; graded last_query] (8/5 rows, 1 queries, 5s, $0.0103)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[89/7140] q05v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error [not submitted; graded last_query] (8/5 rows, 1 queries, 4s, $0.0023)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[90/7140] q05v3/terse bare pi:gpt-6-luna r1: harness_error [not submitted; graded last_query] (3/5 rows, 6 queries, 7s, $0.0003)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[91/7140] q04v3/spec bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 3 queries, 20s, $0.0241)
+[92/7140] q05v3/terse bare pi:gpt-6.1-terra r1: extra_columns (5/5 rows, 7 queries, 16s, $0.0062)
+[93/7140] q05v3/terse bare pi:gpt-6.1-sol r1: extra_columns (5/5 rows, 7 queries, 22s, $0.0102)
+[94/7140] q05v3/spec bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 7 queries, 18s, $0.0014)
+[95/7140] q05v3/spec bare pi:gpt-6-luna r1: extra_columns (5/5 rows, 7 queries, 18s, $0.0008)
+[96/7140] q05v3/spec bare pi:gpt-6.1-terra r1: extra_columns (5/5 rows, 9 queries, 19s, $0.0067)
+[97/7140] q05v3/spec bare pi:gpt-6-astra r1: extra_columns (5/5 rows, 7 queries, 18s, $0.0677)
+[98/7140] q05v3/terse bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 14 queries, 36s, $0.0034)
+[99/7140] q05v3/terse bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 8 queries, 29s, $0.0389)
+[100/7140] q05v3/spec bare pi:gpt-6.1-sol r1: extra_columns (5/5 rows, 7 queries, 24s, $0.0130)
+[101/7140] q05v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 8 queries, 27s, $0.0371)
+[102/7140] q06v3/terse bare pi:gpt-5.6-terra r1: exact (1/1 rows, 4 queries, 24s, $0.0170)
+[103/7140] q05v3/spec bare pi:gpt-5.6-sol r1: extra_columns (5/5 rows, 8 queries, 29s, $0.0385)
+[104/7140] q06v3/terse bare pi:gpt-5.6-sol r1: exact (1/1 rows, 3 queries, 21s, $0.0207)
+[105/7140] q06v3/terse bare pi:gpt-6.1-terra r1: exact (1/1 rows, 9 queries, 15s, $0.0064)
+[106/7140] q05v3/spec bare pi:gpt-5.6-terra r1: extra_columns (5/5 rows, 8 queries, 33s, $0.0247)
+[107/7140] q05v3/terse bare pi:gpt-5.6-terra r1: extra_columns (5/5 rows, 8 queries, 45s, $0.0306)
+[108/7140] q06v3/stakeholder bare pi:gpt-6-luna r1: exact (1/1 rows, 2 queries, 10s, $0.0006)
+[109/7140] q06v3/stakeholder bare pi:gpt-6.1-terra r1: exact (1/1 rows, 2 queries, 10s, $0.0044)
+[110/7140] q05v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (5/5 rows, 13 queries, 39s, $0.0032)
+[111/7140] q06v3/terse bare pi:gpt-6-astra r1: exact (1/1 rows, 3 queries, 17s, $0.0697)
+[112/7140] q06v3/terse bare pi:gpt-6-luna r1: values_differ (1/1 rows, 3 queries, 20s, $0.0008)
+    first diff at row 0: got (13140.2904,) expected (11803420.2534,)
+[113/7140] q06v3/terse bare pi:gpt-6.1-sol r1: exact (1/1 rows, 2 queries, 19s, $0.0100)
+[114/7140] q06v3/stakeholder bare pi:gpt-5.6-luna r1: values_differ (1/1 rows, 4 queries, 18s, $0.0016)
+    first diff at row 0: got (985874.3574,) expected (11803420.2534,)
+[115/7140] q06v3/stakeholder bare pi:gpt-5.6-terra r1: exact (1/1 rows, 3 queries, 16s, $0.0144)
+[116/7140] q06v3/stakeholder bare pi:gpt-5.6-sol r1: exact (1/1 rows, 3 queries, 19s, $0.0334)
+[117/7140] q06v3/stakeholder bare pi:gpt-6.1-sol r1: exact (1/1 rows, 2 queries, 16s, $0.0115)
+[118/7140] q06v3/terse bare pi:gpt-5.6-luna r1: exact (1/1 rows, 7 queries, 43s, $0.0028)
+[119/7140] q06v3/spec bare pi:gpt-5.6-terra r1: exact (1/1 rows, 2 queries, 13s, $0.0124)
+[120/7140] q06v3/stakeholder bare pi:gpt-6-astra r1: exact (1/1 rows, 2 queries, 16s, $0.0574)
+[121/7140] q06v3/spec bare pi:gpt-6.1-terra r1: exact (1/1 rows, 2 queries, 12s, $0.0044)
+[122/7140] q06v3/spec bare pi:gpt-5.6-luna r1: exact (1/1 rows, 2 queries, 15s, $0.0011)
+[123/7140] q06v3/spec bare pi:gpt-6-luna r1: exact (1/1 rows, 2 queries, 14s, $0.0005)
+[124/7140] q06v3/spec bare pi:gpt-6-astra r1: exact (1/1 rows, 2 queries, 13s, $0.0474)
+[125/7140] q06v3/spec bare pi:gpt-6.1-sol r1: exact (1/1 rows, 2 queries, 16s, $0.0092)
+[126/7140] q06v3/spec bare pi:gpt-5.6-sol r1: exact (1/1 rows, 3 queries, 22s, $0.0284)
+[127/7140] q07v3/terse bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 5 queries, 18s, $0.0007)
+[128/7140] q07v3/terse bare pi:gpt-6.1-terra r1: exact (4/4 rows, 9 queries, 17s, $0.0088)
+[129/7140] q07v3/terse bare pi:gpt-6-astra r1: exact (4/4 rows, 6 queries, 16s, $0.0633)
+[130/7140] q07v3/terse bare pi:gpt-5.6-sol r1: harness_error [not submitted; graded last_query] (4/4 rows, 7 queries, 23s, $0.0223)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[131/7140] q07v3/spec bare pi:gpt-5.6-luna r1: harness_error [not submitted; graded last_query] (4/4 rows, 6 queries, 10s, $0.0006)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[132/7140] q07v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (4/4 rows, 6 queries, 12s, $0.0494)
+[133/7140] q07v3/spec bare pi:gpt-6.1-sol r1: harness_error (0/4 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[134/7140] q07v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 5 queries, 17s, $0.0007)
+[135/7140] q07v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (4/4 rows, 6 queries, 20s, $0.0065)
+[136/7140] q07v3/terse bare pi:gpt-6.1-sol r1: exact (4/4 rows, 6 queries, 26s, $0.0164)
+[137/7140] q07v3/terse bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 7 queries, 34s, $0.0229)
+[138/7140] q07v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (4/4 rows, 7 queries, 28s, $0.0023)
+[139/7140] q07v3/terse bare pi:gpt-5.6-luna r1: extra_columns (4/4 rows, 7 queries, 37s, $0.0032)
+[140/7140] q07v3/spec bare pi:gpt-6-luna r1: extra_columns (4/4 rows, 7 queries, 18s, $0.0008)
+[141/7140] q07v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (4/4 rows, 7 queries, 28s, $0.0295)
+[142/7140] q07v3/spec bare pi:gpt-6.1-terra r1: extra_columns (4/4 rows, 6 queries, 15s, $0.0066)
+[143/7140] q07v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (4/4 rows, 6 queries, 27s, $0.0131)
+[144/7140] q07v3/spec bare pi:gpt-6-astra r1: extra_columns (4/4 rows, 6 queries, 17s, $0.0582)
+[145/7140] q07v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 7 queries, 38s, $0.0216)
+[146/7140] q07v3/spec bare pi:gpt-5.6-sol r1: extra_columns (4/4 rows, 7 queries, 28s, $0.0325)
+[147/7140] q08v3/terse bare pi:gpt-6.1-terra r1: values_differ (2/2 rows, 9 queries, 18s, $0.0090)
+    no declared column matches mkt_share on the paired rows
+[148/7140] q07v3/spec bare pi:gpt-5.6-terra r1: extra_columns (4/4 rows, 7 queries, 31s, $0.0251)
+[149/7140] q08v3/terse bare pi:gpt-6-luna r1: values_differ (2/2 rows, 8 queries, 23s, $0.0011)
+    no declared column matches mkt_share on the paired rows
+[150/7140] q08v3/terse bare pi:gpt-6-astra r1: exact (2/2 rows, 9 queries, 19s, $0.0756)
+[151/7140] q08v3/stakeholder bare pi:gpt-6.1-terra r1: exact (2/2 rows, 9 queries, 17s, $0.0073)
+[152/7140] q08v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (2/2 rows, 9 queries, 21s, $0.0010)
+[153/7140] q08v3/stakeholder bare pi:gpt-5.6-terra r1: exact (2/2 rows, 9 queries, 24s, $0.0188)
+[154/7140] q08v3/terse bare pi:gpt-6.1-sol r1: exact (2/2 rows, 8 queries, 27s, $0.0117)
+[155/7140] q08v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (2/2 rows, 11 queries, 26s, $0.0027)
+[156/7140] q08v3/stakeholder bare pi:gpt-6-astra r1: exact (2/2 rows, 8 queries, 16s, $0.0705)
+[157/7140] q08v3/terse bare pi:gpt-5.6-sol r1: extra_columns (2/2 rows, 12 queries, 38s, $0.0533)
+[158/7140] q08v3/stakeholder bare pi:gpt-6.1-sol r1: exact (2/2 rows, 8 queries, 24s, $0.0119)
+[159/7140] q08v3/terse bare pi:gpt-5.6-terra r1: extra_columns (2/2 rows, 11 queries, 43s, $0.0309)
+[160/7140] q08v3/terse bare pi:gpt-5.6-luna r1: values_differ (2/2 rows, 12 queries, 44s, $0.0034)
+    no declared column matches mkt_share on the paired rows
+[161/7140] q08v3/spec bare pi:gpt-5.6-luna r1: extra_columns (2/2 rows, 9 queries, 23s, $0.0021)
+[162/7140] q08v3/spec bare pi:gpt-6.1-terra r1: extra_columns (2/2 rows, 9 queries, 17s, $0.0073)
+[163/7140] q08v3/spec bare pi:gpt-6-luna r1: extra_columns (2/2 rows, 9 queries, 20s, $0.0008)
+[164/7140] q08v3/spec bare pi:gpt-6-astra r1: extra_columns (2/2 rows, 8 queries, 15s, $0.0638)
+[165/7140] q08v3/spec bare pi:gpt-6.1-sol r1: extra_columns (2/2 rows, 8 queries, 19s, $0.0150)
+[166/7140] q08v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (2/2 rows, 12 queries, 38s, $0.0560)
+[167/7140] q09v3/terse bare pi:gpt-6.1-terra r1: extra_columns (175/175 rows, 9 queries, 12s, $0.0066)
+[168/7140] q08v3/spec bare pi:gpt-5.6-sol r1: extra_columns (2/2 rows, 9 queries, 29s, $0.0479)
+[169/7140] q09v3/terse bare pi:gpt-6-luna r1: values_differ (175/175 rows, 9 queries, 15s, $0.0008)
+    no declared column matches sum_profit on the paired rows
+[170/7140] q09v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (175/175 rows, 7 queries, 10s, $0.0016)
+[171/7140] q09v3/terse bare pi:gpt-5.6-sol r1: extra_columns (175/175 rows, 8 queries, 17s, $0.0372)
+[172/7140] q09v3/terse bare pi:gpt-6.1-sol r1: extra_columns (175/175 rows, 7 queries, 13s, $0.0125)
+[173/7140] q08v3/spec bare pi:gpt-5.6-terra r1: extra_columns (2/2 rows, 9 queries, 31s, $0.0236)
+[174/7140] q09v3/terse bare pi:gpt-5.6-luna r1: extra_columns (175/175 rows, 10 queries, 21s, $0.0027)
+[175/7140] q09v3/terse bare pi:gpt-6-astra r1: extra_columns (175/175 rows, 7 queries, 14s, $0.0624)
+[176/7140] q09v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (175/175 rows, 7 queries, 12s, $0.0007)
+[177/7140] q09v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (175/175 rows, 9 queries, 10s, $0.0067)
+[178/7140] q10v3/terse bare pi:gpt-5.6-luna r1: harness_error [not submitted; graded last_query] (8/20 rows, 1 queries, 3s, $0.0002)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[179/7140] q09v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (175/175 rows, 7 queries, 13s, $0.0285)
+[180/7140] q10v3/terse bare pi:gpt-5.6-sol r1: harness_error (0/20 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[181/7140] q10v3/terse bare pi:gpt-6.1-terra r1: harness_error (0/20 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[182/7140] q10v3/terse bare pi:gpt-6-luna r1: harness_error (0/20 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[183/7140] q09v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (175/175 rows, 8 queries, 15s, $0.0230)
+[184/7140] q09v3/terse bare pi:gpt-5.6-terra r1: extra_columns (175/175 rows, 8 queries, 25s, $0.0187)
+[185/7140] q09v3/spec bare pi:gpt-6-luna r1: extra_columns (175/175 rows, 7 queries, 9s, $0.0007)
+[186/7140] q09v3/spec bare pi:gpt-5.6-luna r1: extra_columns (175/175 rows, 7 queries, 11s, $0.0027)
+[187/7140] q09v3/spec bare pi:gpt-6.1-terra r1: extra_columns (175/175 rows, 7 queries, 10s, $0.0064)
+[188/7140] q09v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (175/175 rows, 7 queries, 16s, $0.0129)
+[189/7140] q09v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (175/175 rows, 7 queries, 16s, $0.0567)
+[190/7140] q09v3/spec bare pi:gpt-6.1-sol r1: extra_columns (175/175 rows, 7 queries, 14s, $0.0112)
+[191/7140] q09v3/spec bare pi:gpt-6-astra r1: extra_columns (175/175 rows, 7 queries, 14s, $0.0567)
+[192/7140] q09v3/spec bare pi:gpt-5.6-sol r1: extra_columns (175/175 rows, 8 queries, 17s, $0.0442)
+[193/7140] q10v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (20/20 rows, 6 queries, 10s, $0.0007)
+[194/7140] q10v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (20/20 rows, 5 queries, 9s, $0.0061)
+[195/7140] q09v3/spec bare pi:gpt-5.6-terra r1: extra_columns (175/175 rows, 8 queries, 20s, $0.0227)
+[196/7140] q10v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (20/20 rows, 6 queries, 13s, $0.0016)
+[197/7140] q10v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (20/20 rows, 5 queries, 14s, $0.0131)
+[198/7140] q10v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (20/20 rows, 6 queries, 16s, $0.0495)
+[199/7140] q10v3/spec bare pi:gpt-6-luna r1: extra_columns (20/20 rows, 5 queries, 8s, $0.0008)
+[200/7140] q10v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (20/20 rows, 5 queries, 16s, $0.0553)
+[201/7140] q10v3/spec bare pi:gpt-6.1-terra r1: extra_columns (20/20 rows, 5 queries, 10s, $0.0063)
+[202/7140] q10v3/terse bare pi:gpt-6-astra r1: rows_differ (10/20 rows, 4 queries, 21s, $0.0773)
+    got 10 rows, expected 20
+[203/7140] q10v3/spec bare pi:gpt-5.6-luna r1: extra_columns (20/20 rows, 6 queries, 19s, $0.0027)
+[204/7140] q10v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (20/20 rows, 7 queries, 25s, $0.0248)
+[205/7140] q10v3/spec bare pi:gpt-5.6-sol r1: extra_columns (20/20 rows, 5 queries, 17s, $0.0355)
+[206/7140] q10v3/spec bare pi:gpt-6.1-sol r1: extra_columns (20/20 rows, 5 queries, 15s, $0.0163)
+[207/7140] q10v3/terse bare pi:gpt-6.1-sol r1: extra_columns (20/20 rows, 4 queries, 28s, $0.0168)
+[208/7140] q11v3/terse bare pi:gpt-6-luna r1: rows_differ (3716/2541 rows, 5 queries, 12s, $0.0008)
+    got 3716 rows, expected 2541
+[209/7140] q11v3/terse bare pi:gpt-5.6-luna r1: extra_columns (2541/2541 rows, 9 queries, 17s, $0.0026)
+[210/7140] q11v3/terse bare pi:gpt-6.1-terra r1: extra_columns (2541/2541 rows, 9 queries, 13s, $0.0068)
+[211/7140] q10v3/spec bare pi:gpt-6-astra r1: extra_columns (20/20 rows, 5 queries, 19s, $0.0546)
+[212/7140] q11v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (2541/2541 rows, 5 queries, 9s, $0.0006)
+[213/7140] q10v3/spec bare pi:gpt-5.6-terra r1: extra_columns (20/20 rows, 6 queries, 29s, $0.0240)
+[214/7140] q11v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (2541/2541 rows, 5 queries, 10s, $0.0055)
+[215/7140] q11v3/stakeholder bare pi:gpt-5.6-luna r1: extra_columns (2541/2541 rows, 6 queries, 18s, $0.0023)
+[216/7140] q11v3/terse bare pi:gpt-6-astra r1: extra_columns (2541/2541 rows, 5 queries, 20s, $0.0612)
+[217/7140] q11v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (2541/2541 rows, 4 queries, 14s, $0.0133)
+[218/7140] q11v3/spec bare pi:gpt-6-luna r1: extra_columns (2541/2541 rows, 5 queries, 9s, $0.0007)
+[219/7140] q11v3/stakeholder bare pi:gpt-5.6-sol r1: extra_columns (2541/2541 rows, 6 queries, 21s, $0.0445)
+[220/7140] q11v3/spec bare pi:gpt-6.1-sol r1: extra_columns (2541/2541 rows, 4 queries, 11s, $0.0088)
+[221/7140] q11v3/spec bare pi:gpt-6.1-terra r1: extra_columns (2541/2541 rows, 5 queries, 11s, $0.0056)
+[222/7140] q11v3/terse bare pi:gpt-5.6-sol r1: extra_columns (2541/2541 rows, 8 queries, 31s, $0.0686)
+[223/7140] q11v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (2541/2541 rows, 5 queries, 20s, $0.0594)
+[224/7140] q12v3/stakeholder bare pi:gpt-5.6-luna r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[225/7140] q12v3/terse bare pi:gpt-6-luna r1: harness_error [not submitted; graded last_query] (16/2 rows, 3 queries, 4s, $0.0002)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[226/7140] q12v3/terse bare pi:gpt-5.6-luna r1: harness_error [not submitted; graded last_query] (7/2 rows, 5 queries, 9s, $0.0007)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[227/7140] q10v3/terse bare pi:gpt-5.6-terra r1: rows_differ (1/20 rows, 10 queries, 52s, $0.0449)
+    got 1 rows, expected 20
+[228/7140] q12v3/stakeholder bare pi:gpt-5.6-sol r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[229/7140] q11v3/terse bare pi:gpt-5.6-terra r1: rows_differ (1/2541 rows, 7 queries, 38s, $0.0310)
+    got 1 rows, expected 2541
+[230/7140] q12v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[231/7140] q12v3/stakeholder bare pi:gpt-6.1-terra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[232/7140] q12v3/stakeholder bare pi:gpt-6-luna r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[233/7140] q11v3/spec bare pi:gpt-5.6-luna r1: extra_columns (2541/2541 rows, 6 queries, 22s, $0.0018)
+[234/7140] q12v3/terse bare pi:gpt-6.1-terra r1: harness_error [not submitted; graded last_query] (16/2 rows, 3 queries, 5s, $0.0023)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[235/7140] q12v3/spec bare pi:gpt-5.6-luna r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[236/7140] q11v3/spec bare pi:gpt-5.6-sol r1: extra_columns (2541/2541 rows, 6 queries, 20s, $0.0331)
+[237/7140] q12v3/stakeholder bare pi:gpt-6.1-sol r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[238/7140] q12v3/stakeholder bare pi:gpt-6-astra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[239/7140] q11v3/stakeholder bare pi:gpt-5.6-terra r1: extra_columns (2541/2541 rows, 6 queries, 27s, $0.0235)
+[240/7140] q12v3/terse bare pi:gpt-6.1-sol r1: harness_error [not submitted; graded last_query] (16/2 rows, 3 queries, 5s, $0.0046)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[241/7140] q11v3/spec bare pi:gpt-5.6-terra r1: extra_columns (2541/2541 rows, 6 queries, 21s, $0.0209)
+[242/7140] q12v3/spec bare pi:gpt-5.6-terra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[243/7140] q12v3/spec bare pi:gpt-5.6-sol r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[244/7140] q12v3/spec bare pi:gpt-6.1-sol r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[245/7140] q12v3/spec bare pi:gpt-6.1-terra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[246/7140] q12v3/spec bare pi:gpt-6-luna r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[247/7140] q13v3/terse bare pi:gpt-5.6-luna r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[248/7140] q13v3/terse bare pi:gpt-5.6-terra r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[249/7140] q12v3/spec bare pi:gpt-6-astra r1: harness_error (0/2 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[250/7140] q12v3/terse bare pi:gpt-6-astra r1: harness_error [not submitted; graded last_query] (8/2 rows, 1 queries, 5s, $0.0103)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[251/7140] q13v3/terse bare pi:gpt-5.6-sol r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[252/7140] q12v3/terse bare pi:gpt-5.6-sol r1: harness_error [not submitted; graded last_query] (1/2 rows, 6 queries, 9s, $0.0206)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[253/7140] q13v3/terse bare pi:gpt-6-luna r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[254/7140] q13v3/terse bare pi:gpt-6.1-terra r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[255/7140] q13v3/terse bare pi:gpt-6.1-sol r1: harness_error (0/37 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[256/7140] q11v3/terse bare pi:gpt-6.1-sol r1: harness_error [not submitted; graded last_query] (9/2541 rows, 5 queries, 34s, $0.0060)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[257/7140] q13v3/terse bare pi:gpt-6-astra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[258/7140] q13v3/stakeholder bare pi:gpt-5.6-sol r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[259/7140] q13v3/stakeholder bare pi:gpt-6-luna r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[260/7140] q13v3/stakeholder bare pi:gpt-6.1-terra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[261/7140] q13v3/stakeholder bare pi:gpt-5.6-luna r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[262/7140] q13v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[263/7140] q13v3/stakeholder bare pi:gpt-6.1-sol r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[264/7140] q11v3/spec bare pi:gpt-6-astra r1: extra_columns (2541/2541 rows, 4 queries, 15s, $0.0463)
+[265/7140] q13v3/spec bare pi:gpt-5.6-terra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[266/7140] q13v3/stakeholder bare pi:gpt-6-astra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[267/7140] q13v3/spec bare pi:gpt-6-luna r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[268/7140] q13v3/spec bare pi:gpt-5.6-sol r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[269/7140] q13v3/spec bare pi:gpt-6.1-sol r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[270/7140] q13v3/spec bare pi:gpt-5.6-luna r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[271/7140] q13v3/spec bare pi:gpt-6.1-terra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[272/7140] q13v3/spec bare pi:gpt-6-astra r1: harness_error (0/37 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[273/7140] q14v3/terse bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[274/7140] q14v3/terse bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[275/7140] q14v3/terse bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[276/7140] q14v3/terse bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[277/7140] q14v3/terse bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[278/7140] q14v3/terse bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[279/7140] q14v3/terse bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[280/7140] q14v3/stakeholder bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[281/7140] q14v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[282/7140] q14v3/stakeholder bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[283/7140] q14v3/stakeholder bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[284/7140] q14v3/stakeholder bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[285/7140] q14v3/stakeholder bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[286/7140] q14v3/stakeholder bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[287/7140] q14v3/spec bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[288/7140] q14v3/spec bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[289/7140] q14v3/spec bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[290/7140] q14v3/spec bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[291/7140] q14v3/spec bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[292/7140] q14v3/spec bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[293/7140] q14v3/spec bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[294/7140] q15v3/terse bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[295/7140] q15v3/terse bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[296/7140] q15v3/terse bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[297/7140] q15v3/terse bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[298/7140] q15v3/terse bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[299/7140] q15v3/terse bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[300/7140] q15v3/stakeholder bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[301/7140] q15v3/terse bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[302/7140] q15v3/stakeholder bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[303/7140] q15v3/stakeholder bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[304/7140] q15v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[305/7140] q15v3/stakeholder bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[306/7140] q15v3/stakeholder bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[307/7140] q15v3/spec bare pi:gpt-5.6-terra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[308/7140] q15v3/stakeholder bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[309/7140] q15v3/spec bare pi:gpt-5.6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[310/7140] q15v3/spec bare pi:gpt-6-luna r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[311/7140] q15v3/spec bare pi:gpt-5.6-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[312/7140] q15v3/spec bare pi:gpt-6-astra r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[313/7140] q16v3/terse bare pi:gpt-5.6-luna r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[314/7140] q15v3/spec bare pi:gpt-6.1-sol r1: harness_error (0/1 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[315/7140] q15v3/spec bare pi:gpt-6.1-terra r1: harness_error (0/1 rows, 0 queries, 2s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[316/7140] q16v3/terse bare pi:gpt-5.6-sol r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[317/7140] q16v3/stakeholder bare pi:gpt-5.6-terra r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[318/7140] q16v3/terse bare pi:gpt-6.1-terra r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[319/7140] q16v3/stakeholder bare pi:gpt-5.6-luna r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[320/7140] q16v3/terse bare pi:gpt-6-luna r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[321/7140] q16v3/terse bare pi:gpt-5.6-terra r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[322/7140] q16v3/terse bare pi:gpt-6.1-sol r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[323/7140] q16v3/stakeholder bare pi:gpt-5.6-sol r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[324/7140] q16v3/terse bare pi:gpt-6-astra r1: harness_error (0/2762 rows, 0 queries, 1s, $0.0000)
+    OpenAI API error (429): 429 {"detail":"Rate limit exceeded"}
+[325/7140] q16v3/spec bare pi:gpt-6.1-terra r1: extra_columns (2762/2762 rows, 4 queries, 9s, $0.0057)
+[326/7140] q16v3/spec bare pi:gpt-5.6-luna r1: extra_columns (2762/2762 rows, 4 queries, 10s, $0.0013)
+[327/7140] q12v3/terse bare pi:gpt-5.6-terra r1: values_differ (2/2 rows, 4 queries, 28s, $0.0246)
+    no declared column matches low_line_count on the paired rows
+[328/7140] q16v3/spec bare pi:gpt-6-luna r1: extra_columns (2762/2762 rows, 4 queries, 10s, $0.0007)
+[329/7140] q16v3/stakeholder bare pi:gpt-6.1-sol r1: extra_columns (2762/2762 rows, 4 queries, 13s, $0.0094)
+[330/7140] q16v3/spec bare pi:gpt-5.6-terra r1: extra_columns (2762/2762 rows, 4 queries, 14s, $0.0208)
+[331/7140] q16v3/stakeholder bare pi:gpt-6-luna r1: extra_columns (2762/2762 rows, 4 queries, 15s, $0.0007)
+[332/7140] q16v3/stakeholder bare pi:gpt-6-astra r1: extra_columns (2762/2762 rows, 4 queries, 15s, $0.0488)
+[333/7140] q16v3/spec bare pi:gpt-6-astra r1: extra_columns (2762/2762 rows, 4 queries, 15s, $0.0492)
+[334/7140] q16v3/spec bare pi:gpt-5.6-sol r1: extra_columns (2762/2762 rows, 4 queries, 15s, $0.0275)
+[335/7140] q16v3/stakeholder bare pi:gpt-6.1-terra r1: extra_columns (2762/2762 rows, 4 queries, 16s, $0.0068)
+[336/7140] q16v3/spec bare pi:gpt-6.1-sol r1: extra_columns (2762/2762 rows, 4 queries, 17s, $0.0095)
+[337/7140] q17v3/terse bare pi:gpt-6-luna r1: rows_differ (7/1 rows, 4 queries, 19s, $0.0007)
+    got 7 rows, expected 1
+[338/7140] q17v3/terse bare pi:gpt-5.6-terra r1: exact (1/1 rows, 4 queries, 23s, $0.0191)
+[339/7140] q17v3/stakeholder bare pi:gpt-6-luna r1: exact (1/1 rows, 4 queries, 10s, $0.0006)
+[340/7140] q17v3/stakeholder bare pi:gpt-6.1-terra r1: exact (1/1 rows, 9 queries, 11s, $0.0064)
+[341/7140] q17v3/stakeholder bare pi:gpt-5.6-sol r1: exact (1/1 rows, 4 queries, 12s, $0.0278)
+[342/7140] q17v3/spec bare pi:gpt-5.6-luna r1: exact (1/1 rows, 3 queries, 10s, $0.0012)
+[343/7140] q17v3/terse bare pi:gpt-5.6-luna r1: rows_differ (7/1 rows, 7 queries, 27s, $0.0028)
+    got 7 rows, expected 1
+[344/7140] q17v3/terse bare pi:gpt-6.1-terra r1: exact (1/1 rows, 4 queries, 18s, $0.0079)
+[345/7140] q17v3/stakeholder bare pi:gpt-5.6-luna r1: exact (1/1 rows, 6 queries, 17s, $0.0017)
+[346/7140] q17v3/stakeholder bare pi:gpt-6.1-sol r1: exact (1/1 rows, 3 queries, 13s, $0.0132)
+[347/7140] q17v3/stakeholder bare pi:gpt-6-astra r1: exact (1/1 rows, 3 queries, 13s, $0.0532)
+[348/7140] q17v3/terse bare pi:gpt-6-astra r1: exact (1/1 rows, 4 queries, 20s, $0.0603)
+[349/7140] q17v3/stakeholder bare pi:gpt-5.6-terra r1: exact (1/1 rows, 4 queries, 20s, $0.0276)
+[350/7140] q17v3/terse bare pi:gpt-6.1-sol r1: exact (1/1 rows, 5 queries, 24s, $0.0130)
+[351/7140] q17v3/spec bare pi:gpt-6.1-terra r1: exact (1/1 rows, 3 queries, 11s, $0.0051)
+[352/7140] q17v3/spec bare pi:gpt-5.6-sol r1: exact (1/1 rows, 4 queries, 17s, $0.0322)
+[353/7140] q17v3/spec bare pi:gpt-6-astra r1: exact (1/1 rows, 3 queries, 10s, $0.0434)

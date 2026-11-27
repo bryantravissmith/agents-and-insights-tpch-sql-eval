@@ -1,0 +1,29 @@
+batch 20261107-064935-pilot-pi-gemini-flash: 10 runs (10 tasks x 1 agents x 1 conditions x 1 repeats), 5 parallel
+[1/10] q04v3/spec bare pi:gemini-3.8-flash r1: extra_columns (5/5 rows, 5 queries, 20s, $0.0148)
+[2/10] q01v3/terse bare pi:gemini-3.8-flash r1: extra_columns (4/4 rows, 5 queries, 41s, $0.0348)
+[3/10] q21v3/spec bare pi:gemini-3.8-flash r1: extra_columns (47/47 rows, 7 queries, 36s, $0.0308)
+[4/10] q01v3/spec bare pi:gemini-3.8-flash r1: extra_columns (4/4 rows, 5 queries, 63s, $0.0424)
+[5/10] q04v3/terse bare pi:gemini-3.8-flash r1: extra_columns (5/5 rows, 9 queries, 75s, $0.0481)
+[6/10] q21v3/terse bare pi:gemini-3.8-flash r1: exact (47/47 rows, 11 queries, 100s, $0.0769)
+[7/10] n05v3/spec bare pi:gemini-3.8-flash r1: extra_columns (5/5 rows, 16 queries, 86s, $0.0886)
+[8/10] n05v3/terse bare pi:gemini-3.8-flash r1: values_differ (5/5 rows, 13 queries, 132s, $0.1023)
+    no declared column matches avg_orders_per_customer on the paired rows
+[9/10] h04v3/spec bare pi:gemini-3.8-flash r1: extra_columns (5/5 rows, 21 queries, 138s, $0.1027)
+[10/10] h04v3/terse bare pi:gemini-3.8-flash r1: extra_columns (5/5 rows, 38 queries, 295s, $0.2397)
+
+h04v3                               terse          spec   queries   wall_s   cost/run
+  bare   pi:gemini-3.8-flash          1/1           1/1      29.5      216    $0.1712
+
+n05v3                               terse          spec   queries   wall_s   cost/run
+  bare   pi:gemini-3.8-flash          0/1           1/1      14.5      109    $0.0955
+
+q01v3                               terse          spec   queries   wall_s   cost/run
+  bare   pi:gemini-3.8-flash          1/1           1/1       5.0       52    $0.0386
+
+q04v3                               terse          spec   queries   wall_s   cost/run
+  bare   pi:gemini-3.8-flash          1/1           1/1       7.0       48    $0.0314
+
+q21v3                               terse          spec   queries   wall_s   cost/run
+  bare   pi:gemini-3.8-flash          1/1           1/1       9.0       68    $0.0538
+
+9/10 correct; misses by verdict: {'values_differ': 1}

@@ -1,0 +1,29 @@
+batch 20261107-073022-dialect-terse: 160 planned, re-running 0 (0 never finished, 0 provider failures), 4 parallel
+
+h02v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         1/10       8.8       46    $0.0039
+  bare   pi:grok-4.7              0/9      15.8      112    $0.0810
+  dialect pi:gpt-5.6-luna         1/10      10.0       50    $0.0041
+  dialect pi:grok-4.7              0/8      19.4      113    $0.1096
+
+h03v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna        10/10       8.7       42    $0.0035
+  bare   pi:grok-4.7              6/8      12.2       68    $0.0671
+  dialect pi:gpt-5.6-luna        10/10       9.1       39    $0.0035
+  dialect pi:grok-4.7              4/8      12.2       95    $0.0784
+
+h04v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         9/10       9.3       50    $0.0043
+  bare   pi:grok-4.7              4/8      16.6      147    $0.1317
+  dialect pi:gpt-5.6-luna         8/10      10.1       51    $0.0046
+  dialect pi:grok-4.7              5/8      27.2      180    $0.2370
+
+h06v3                           terse   queries   wall_s   cost/run
+  bare   pi:gpt-5.6-luna         3/10      10.7       55    $0.0050
+  bare   pi:grok-4.7              0/9      24.9      170    $0.1908
+  dialect pi:gpt-5.6-luna         3/10      11.3       61    $0.0056
+  dialect pi:grok-4.7              0/8      27.9      196    $0.2418
+
+64/146 correct; misses by verdict: {'values_differ': 51, 'columns_differ': 16, 'rows_differ': 12, 'missing_columns': 2, 'sql_error': 1}
+left out 14 harness errors (provider failures, crashes); `resume` re-runs provider failures
+never called submit_sql, graded anyway for diagnosis (never counted correct): {'last_query': 16}

@@ -1,0 +1,433 @@
+batch 20261101-161536-grid-v3-xai: 2040 planned, re-running 265 (0 never finished, 265 provider failures), 8 parallel
+[1/265] n03v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 7 queries, 11s, $0.0177)
+[2/265] n03v3/terse bare pi:grok-4.5 r9: extra_columns (5/5 rows, 7 queries, 12s, $0.0232)
+[3/265] n03v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 7 queries, 13s, $0.0253)
+[4/265] n03v3/stakeholder bare pi:grok-4.7 r9: extra_columns (5/5 rows, 7 queries, 16s, $0.0308)
+[5/265] n03v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 7 queries, 19s, $0.0262)
+[6/265] n02v3/stakeholder bare pi:grok-4.7 r9: extra_columns (5/5 rows, 11 queries, 19s, $0.0333)
+[7/265] n03v3/terse bare pi:grok-4.7 r9: extra_columns (5/5 rows, 11 queries, 24s, $0.0441)
+[8/265] n04v3/terse bare pi:grok-4.7 r9: values_differ (12/12 rows, 4 queries, 13s, $0.0204)
+    no declared column matches change on the paired rows
+[9/265] n04v3/stakeholder bare pi:grok-4.5 r9: extra_columns (12/12 rows, 5 queries, 15s, $0.0213)
+[10/265] n04v3/terse bare pi:grok-4.5 r9: extra_columns (12/12 rows, 7 queries, 17s, $0.0249)
+[11/265] n04v3/spec bare pi:grok-4.5 r9: extra_columns (12/12 rows, 4 queries, 11s, $0.0157)
+[12/265] n04v3/stakeholder bare pi:grok-4.7 r9: extra_columns (12/12 rows, 6 queries, 17s, $0.0265)
+[13/265] n04v3/spec bare pi:grok-4.7 r9: extra_columns (12/12 rows, 5 queries, 15s, $0.0296)
+[14/265] n05v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 4 queries, 11s, $0.0180)
+[15/265] n05v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 4 queries, 11s, $0.0137)
+[16/265] n05v3/terse bare pi:grok-4.5 r9: extra_columns (5/5 rows, 6 queries, 22s, $0.0229)
+[17/265] n05v3/stakeholder bare pi:grok-4.7 r9: exact (5/5 rows, 9 queries, 19s, $0.0277)
+[18/265] n05v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 4 queries, 14s, $0.0203)
+[19/265] n06v3/terse bare pi:grok-4.5 r9: extra_columns (5/5 rows, 6 queries, 14s, $0.0202)
+[20/265] n06v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 6 queries, 15s, $0.0190)
+[21/265] n06v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 4 queries, 11s, $0.0140)
+[22/265] h01v3/terse bare pi:grok-4.5 r9: extra_columns (8/8 rows, 8 queries, 17s, $0.0207)
+[23/265] n06v3/stakeholder bare pi:grok-4.7 r9: extra_columns (5/5 rows, 10 queries, 20s, $0.0427)
+[24/265] n06v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 6 queries, 19s, $0.0278)
+[25/265] n06v3/terse bare pi:grok-4.7 r9: extra_columns (5/5 rows, 13 queries, 35s, $0.0522)
+[26/265] h01v3/stakeholder bare pi:grok-4.5 r9: extra_columns (8/8 rows, 5 queries, 16s, $0.0197)
+[27/265] n05v3/terse bare pi:grok-4.7 r9: exact (5/5 rows, 12 queries, 53s, $0.0700)
+[28/265] h01v3/spec bare pi:grok-4.5 r9: extra_columns (8/8 rows, 6 queries, 14s, $0.0285)
+[29/265] h01v3/spec bare pi:grok-4.7 r9: extra_columns (8/8 rows, 9 queries, 17s, $0.0299)
+[30/265] h01v3/stakeholder bare pi:grok-4.7 r9: extra_columns (8/8 rows, 8 queries, 22s, $0.0429)
+[31/265] q22v3/terse bare pi:grok-4.7 r9: rows_differ (1/7 rows, 20 queries, 90s, $0.0882)
+    got 1 rows, expected 7
+[32/265] h02v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 6 queries, 17s, $0.0272)
+[33/265] h02v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 5 queries, 19s, $0.0262)
+[34/265] h03v3/terse bare pi:grok-4.5 r9: exact (25/25 rows, 8 queries, 23s, $0.0348)
+[35/265] h02v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 8 queries, 28s, $0.0435)
+[36/265] h03v3/stakeholder bare pi:grok-4.5 r9: extra_columns (25/25 rows, 6 queries, 15s, $0.0275)
+[37/265] h02v3/stakeholder bare pi:grok-4.7 r9: extra_columns (5/5 rows, 7 queries, 43s, $0.0498)
+[38/265] h03v3/spec bare pi:grok-4.5 r9: extra_columns (25/25 rows, 6 queries, 19s, $0.0346)
+[39/265] h02v3/terse bare pi:grok-4.5 r9: values_differ (5/5 rows, 12 queries, 65s, $0.0904)
+    no declared column matches sprees on the paired rows
+[40/265] h03v3/stakeholder bare pi:grok-4.7 r9: extra_columns (25/25 rows, 6 queries, 47s, $0.0421)
+[41/265] h01v3/terse bare pi:grok-4.7 r9: extra_columns (8/8 rows, 12 queries, 115s, $0.1145)
+[42/265] h04v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 10 queries, 32s, $0.0468)
+[43/265] h04v3/terse bare pi:grok-4.5 r9: extra_columns (5/5 rows, 14 queries, 48s, $0.0626)
+[44/265] h02v3/terse bare pi:grok-4.7 r9: values_differ (5/5 rows, 19 queries, 101s, $0.1242)
+    no declared column matches sprees on the paired rows
+[45/265] h03v3/spec bare pi:grok-4.7 r9: extra_columns (25/25 rows, 12 queries, 62s, $0.0756)
+[46/265] h03v3/terse bare pi:grok-4.7 r9: exact (25/25 rows, 15 queries, 89s, $0.0930)
+[47/265] h04v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 7 queries, 18s, $0.0215)
+[48/265] h05v3/terse bare pi:grok-4.5 r9: values_differ (30/30 rows, 11 queries, 22s, $0.0258)
+    no declared column matches change on the paired rows
+[49/265] h05v3/spec bare pi:grok-4.5 r9: extra_columns (30/30 rows, 8 queries, 16s, $0.0315)
+[50/265] h05v3/stakeholder bare pi:grok-4.5 r9: extra_columns (30/30 rows, 10 queries, 27s, $0.0342)
+[51/265] h05v3/spec bare pi:grok-4.7 r9: extra_columns (30/30 rows, 8 queries, 23s, $0.0310)
+[52/265] h05v3/stakeholder bare pi:grok-4.7 r9: exact (30/30 rows, 8 queries, 36s, $0.0460)
+[53/265] h06v3/stakeholder bare pi:grok-4.5 r9: extra_columns (5/5 rows, 5 queries, 16s, $0.0258)
+[54/265] h06v3/terse bare pi:grok-4.5 r9: columns_differ (5/5 rows, 10 queries, 29s, $0.0295)
+    got 3 columns ['s_suppkey', 's_name', 'rank_improvement'], expected 1 ['supplier']
+[55/265] h05v3/terse bare pi:grok-4.7 r9: extra_columns (30/30 rows, 17 queries, 70s, $0.0696)
+[56/265] h06v3/spec bare pi:grok-4.5 r9: extra_columns (5/5 rows, 5 queries, 12s, $0.0168)
+[57/265] q01v3/terse bare pi:grok-4.5 r10: extra_columns (4/4 rows, 2 queries, 8s, $0.0148)
+[58/265] q01v3/terse bare pi:grok-4.7 r10: extra_columns (4/4 rows, 3 queries, 15s, $0.0274)
+[59/265] q01v3/stakeholder bare pi:grok-4.5 r10: exact (4/4 rows, 2 queries, 9s, $0.0107)
+[60/265] q01v3/spec bare pi:grok-4.5 r10: extra_columns (4/4 rows, 2 queries, 10s, $0.0134)
+[61/265] q01v3/stakeholder bare pi:grok-4.7 r10: extra_columns (4/4 rows, 4 queries, 14s, $0.0215)
+[62/265] h04v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 18 queries, 105s, $0.1605)
+[63/265] q02v3/terse bare pi:grok-4.5 r10: rows_differ (58/44 rows, 10 queries, 12s, $0.0195)
+    got 58 rows, expected 44
+[64/265] h04v3/stakeholder bare pi:grok-4.7 r9: values_differ (5/5 rows, 19 queries, 130s, $0.1717)
+    no declared column matches p90_order_size on the paired rows
+[65/265] h06v3/stakeholder bare pi:grok-4.7 r9: extra_columns (5/5 rows, 15 queries, 72s, $0.0895)
+[66/265] h06v3/spec bare pi:grok-4.7 r9: extra_columns (5/5 rows, 17 queries, 62s, $0.1206)
+[67/265] q02v3/stakeholder bare pi:grok-4.5 r10: extra_columns (44/44 rows, 7 queries, 10s, $0.0131)
+[68/265] q03v3/terse bare pi:grok-4.5 r10: extra_columns (10/10 rows, 7 queries, 10s, $0.0162)
+[69/265] q02v3/spec bare pi:grok-4.5 r10: extra_columns (44/44 rows, 7 queries, 13s, $0.0310)
+[70/265] q02v3/stakeholder bare pi:grok-4.7 r10: extra_columns (44/44 rows, 12 queries, 19s, $0.0386)
+[71/265] h04v3/terse bare pi:grok-4.7 r9: extra_columns (5/5 rows, 23 queries, 177s, $0.2738)
+[72/265] q02v3/spec bare pi:grok-4.7 r10: extra_columns (44/44 rows, 9 queries, 16s, $0.0328)
+[73/265] q02v3/terse bare pi:grok-4.7 r10: exact (44/44 rows, 11 queries, 36s, $0.0405)
+[74/265] q03v3/stakeholder bare pi:grok-4.5 r10: extra_columns (10/10 rows, 4 queries, 8s, $0.0141)
+[75/265] q03v3/spec bare pi:grok-4.5 r10: extra_columns (10/10 rows, 4 queries, 8s, $0.0155)
+[76/265] q03v3/stakeholder bare pi:grok-4.7 r10: extra_columns (10/10 rows, 5 queries, 12s, $0.0237)
+[77/265] q04v3/terse bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 11s, $0.0157)
+[78/265] q04v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 5 queries, 10s, $0.0187)
+[79/265] q01v3/spec bare pi:grok-4.7 r10: extra_columns (4/4 rows, 5 queries, 53s, $0.0571)
+[80/265] q03v3/spec bare pi:grok-4.7 r10: extra_columns (10/10 rows, 5 queries, 14s, $0.0203)
+[81/265] q04v3/stakeholder bare pi:grok-4.5 r10: exact (5/5 rows, 4 queries, 8s, $0.0107)
+[82/265] q03v3/terse bare pi:grok-4.7 r10: extra_columns (10/10 rows, 8 queries, 20s, $0.0361)
+[83/265] q04v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 8s, $0.0115)
+[84/265] q04v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 5 queries, 14s, $0.0183)
+[85/265] q05v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 9 queries, 10s, $0.0153)
+[86/265] q04v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 4 queries, 12s, $0.0242)
+[87/265] q05v3/terse bare pi:grok-4.5 r10: extra_columns (5/5 rows, 9 queries, 12s, $0.0195)
+[88/265] q05v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 10 queries, 15s, $0.0222)
+[89/265] q05v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 8 queries, 11s, $0.0240)
+[90/265] q05v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 16s, $0.0272)
+[91/265] q06v3/stakeholder bare pi:grok-4.5 r10: exact (1/1 rows, 2 queries, 8s, $0.0087)
+[92/265] q06v3/spec bare pi:grok-4.5 r10: exact (1/1 rows, 2 queries, 6s, $0.0076)
+[93/265] q06v3/terse bare pi:grok-4.5 r10: exact (1/1 rows, 5 queries, 13s, $0.0137)
+[94/265] q05v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 8 queries, 16s, $0.0261)
+[95/265] q06v3/spec bare pi:grok-4.7 r10: exact (1/1 rows, 3 queries, 9s, $0.0186)
+[96/265] q06v3/stakeholder bare pi:grok-4.7 r10: exact (1/1 rows, 5 queries, 16s, $0.0201)
+[97/265] q07v3/terse bare pi:grok-4.5 r10: extra_columns (4/4 rows, 8 queries, 13s, $0.0192)
+[98/265] q07v3/stakeholder bare pi:grok-4.5 r10: extra_columns (4/4 rows, 7 queries, 10s, $0.0233)
+[99/265] q07v3/spec bare pi:grok-4.5 r10: extra_columns (4/4 rows, 7 queries, 13s, $0.0168)
+[100/265] q06v3/terse bare pi:grok-4.7 r10: exact (1/1 rows, 8 queries, 28s, $0.0355)
+[101/265] q07v3/terse bare pi:grok-4.7 r10: exact (4/4 rows, 8 queries, 20s, $0.0298)
+[102/265] q07v3/stakeholder bare pi:grok-4.7 r10: exact (4/4 rows, 10 queries, 19s, $0.0297)
+[103/265] q07v3/spec bare pi:grok-4.7 r10: extra_columns (4/4 rows, 8 queries, 17s, $0.0380)
+[104/265] q08v3/terse bare pi:grok-4.5 r10: exact (2/2 rows, 12 queries, 15s, $0.0230)
+[105/265] q08v3/terse bare pi:grok-4.7 r10: exact (2/2 rows, 12 queries, 19s, $0.0309)
+[106/265] q08v3/stakeholder bare pi:grok-4.5 r10: exact (2/2 rows, 13 queries, 15s, $0.0256)
+[107/265] q08v3/spec bare pi:grok-4.5 r10: extra_columns (2/2 rows, 12 queries, 14s, $0.0279)
+[108/265] q08v3/stakeholder bare pi:grok-4.7 r10: extra_columns (2/2 rows, 14 queries, 18s, $0.0357)
+[109/265] q09v3/terse bare pi:grok-4.5 r10: extra_columns (175/175 rows, 11 queries, 12s, $0.0163)
+[110/265] q08v3/spec bare pi:grok-4.7 r10: extra_columns (2/2 rows, 13 queries, 19s, $0.0299)
+[111/265] q09v3/stakeholder bare pi:grok-4.5 r10: extra_columns (175/175 rows, 8 queries, 11s, $0.0239)
+[112/265] q09v3/spec bare pi:grok-4.5 r10: extra_columns (175/175 rows, 8 queries, 10s, $0.0254)
+[113/265] q09v3/stakeholder bare pi:grok-4.7 r10: extra_columns (175/175 rows, 13 queries, 17s, $0.0357)
+[114/265] q10v3/stakeholder bare pi:grok-4.5 r10: extra_columns (20/20 rows, 5 queries, 9s, $0.0112)
+[115/265] q09v3/terse bare pi:grok-4.7 r10: extra_columns (175/175 rows, 14 queries, 27s, $0.0351)
+[116/265] q10v3/spec bare pi:grok-4.5 r10: extra_columns (20/20 rows, 6 queries, 11s, $0.0171)
+[117/265] q10v3/stakeholder bare pi:grok-4.7 r10: extra_columns (20/20 rows, 6 queries, 14s, $0.0237)
+[118/265] q10v3/terse bare pi:grok-4.5 r10: rows_differ (3767/20 rows, 9 queries, 25s, $0.0323)
+    got 3767 rows, expected 20
+[119/265] q11v3/terse bare pi:grok-4.5 r10: extra_columns (2541/2541 rows, 8 queries, 16s, $0.0210)
+[120/265] q10v3/spec bare pi:grok-4.7 r10: extra_columns (20/20 rows, 7 queries, 20s, $0.0322)
+[121/265] q11v3/stakeholder bare pi:grok-4.5 r10: extra_columns (2541/2541 rows, 7 queries, 14s, $0.0166)
+[122/265] q09v3/spec bare pi:grok-4.7 r10: extra_columns (175/175 rows, 12 queries, 40s, $0.0417)
+[123/265] q11v3/stakeholder bare pi:grok-4.7 r10: extra_columns (2541/2541 rows, 7 queries, 14s, $0.0185)
+[124/265] q10v3/terse bare pi:grok-4.7 r10: rows_differ (1/20 rows, 10 queries, 40s, $0.0396)
+    got 1 rows, expected 20
+[125/265] q11v3/spec bare pi:grok-4.5 r10: extra_columns (2541/2541 rows, 7 queries, 12s, $0.0255)
+[126/265] q12v3/stakeholder bare pi:grok-4.5 r10: exact (2/2 rows, 3 queries, 9s, $0.0163)
+[127/265] q12v3/terse bare pi:grok-4.5 r10: values_differ (2/2 rows, 7 queries, 14s, $0.0214)
+    no declared column matches low_line_count on the paired rows
+[128/265] q11v3/spec bare pi:grok-4.7 r10: extra_columns (2541/2541 rows, 8 queries, 18s, $0.0243)
+[129/265] q12v3/spec bare pi:grok-4.5 r10: extra_columns (2/2 rows, 4 queries, 12s, $0.0185)
+[130/265] q12v3/stakeholder bare pi:grok-4.7 r10: exact (2/2 rows, 5 queries, 14s, $0.0194)
+[131/265] q12v3/spec bare pi:grok-4.7 r10: extra_columns (2/2 rows, 5 queries, 11s, $0.0207)
+[132/265] q12v3/terse bare pi:grok-4.7 r10: values_differ (2/2 rows, 8 queries, 24s, $0.0361)
+    no declared column matches low_line_count on the paired rows
+[133/265] q13v3/stakeholder bare pi:grok-4.5 r10: extra_columns (37/37 rows, 6 queries, 12s, $0.0175)
+[134/265] q13v3/spec bare pi:grok-4.5 r10: extra_columns (37/37 rows, 4 queries, 8s, $0.0123)
+[135/265] q13v3/terse bare pi:grok-4.5 r10: extra_columns (37/37 rows, 6 queries, 18s, $0.0246)
+[136/265] q11v3/terse bare pi:grok-4.7 r10: rows_differ (22/2541 rows, 15 queries, 48s, $0.0591)
+    got 22 rows, expected 2541
+[137/265] q13v3/stakeholder bare pi:grok-4.7 r10: extra_columns (37/37 rows, 6 queries, 16s, $0.0209)
+[138/265] q14v3/stakeholder bare pi:grok-4.5 r10: exact (1/1 rows, 4 queries, 8s, $0.0098)
+[139/265] q14v3/terse bare pi:grok-4.5 r10: exact (1/1 rows, 6 queries, 11s, $0.0128)
+[140/265] q14v3/spec bare pi:grok-4.5 r10: exact (1/1 rows, 4 queries, 8s, $0.0149)
+[141/265] q14v3/stakeholder bare pi:grok-4.7 r10: exact (1/1 rows, 7 queries, 11s, $0.0174)
+[142/265] q14v3/spec bare pi:grok-4.7 r10: exact (1/1 rows, 4 queries, 10s, $0.0157)
+[143/265] q13v3/spec bare pi:grok-4.7 r10: extra_columns (37/37 rows, 9 queries, 25s, $0.0368)
+[144/265] q14v3/terse bare pi:grok-4.7 r10: exact (1/1 rows, 7 queries, 21s, $0.0261)
+[145/265] q15v3/stakeholder bare pi:grok-4.5 r10: extra_columns (1/1 rows, 4 queries, 9s, $0.0121)
+[146/265] q15v3/terse bare pi:grok-4.5 r10: extra_columns (1/1 rows, 8 queries, 14s, $0.0163)
+[147/265] q15v3/terse bare pi:grok-4.7 r10: exact (1/1 rows, 6 queries, 13s, $0.0235)
+[148/265] q13v3/terse bare pi:grok-4.7 r10: extra_columns (37/37 rows, 10 queries, 41s, $0.0454)
+[149/265] q15v3/stakeholder bare pi:grok-4.7 r10: extra_columns (1/1 rows, 6 queries, 11s, $0.0191)
+[150/265] q15v3/spec bare pi:grok-4.5 r10: extra_columns (1/1 rows, 4 queries, 10s, $0.0146)
+[151/265] q16v3/stakeholder bare pi:grok-4.5 r10: exact (2762/2762 rows, 4 queries, 8s, $0.0096)
+[152/265] q15v3/spec bare pi:grok-4.7 r10: extra_columns (1/1 rows, 5 queries, 14s, $0.0213)
+[153/265] q16v3/spec bare pi:grok-4.5 r10: extra_columns (2762/2762 rows, 4 queries, 8s, $0.0103)
+[154/265] q16v3/terse bare pi:grok-4.5 r10: rows_differ (150/2762 rows, 10 queries, 18s, $0.0259)
+    got 150 rows, expected 2762
+[155/265] q17v3/terse bare pi:grok-4.5 r10: exact (1/1 rows, 10 queries, 12s, $0.0212)
+[156/265] q16v3/spec bare pi:grok-4.7 r10: extra_columns (2762/2762 rows, 6 queries, 21s, $0.0240)
+[157/265] q17v3/stakeholder bare pi:grok-4.5 r10: exact (1/1 rows, 8 queries, 15s, $0.0215)
+[158/265] q17v3/stakeholder bare pi:grok-4.7 r10: exact (1/1 rows, 5 queries, 13s, $0.0186)
+[159/265] q17v3/spec bare pi:grok-4.5 r10: exact (1/1 rows, 4 queries, 8s, $0.0145)
+[160/265] q16v3/stakeholder bare pi:grok-4.7 r10: exact (2762/2762 rows, 10 queries, 30s, $0.0440)
+[161/265] q17v3/terse bare pi:grok-4.7 r10: exact (1/1 rows, 7 queries, 24s, $0.0269)
+[162/265] q18v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 5 queries, 9s, $0.0187)
+[163/265] q18v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 7s, $0.0148)
+[164/265] q17v3/spec bare pi:grok-4.7 r10: exact (1/1 rows, 5 queries, 17s, $0.0261)
+[165/265] q18v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 5 queries, 14s, $0.0193)
+[166/265] q18v3/terse bare pi:grok-4.5 r10: rows_differ (1398/5 rows, 5 queries, 17s, $0.0195)
+    got 1398 rows, expected 5
+[167/265] q18v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 5 queries, 11s, $0.0189)
+[168/265] q19v3/terse bare pi:grok-4.5 r10: values_differ (1/1 rows, 9 queries, 12s, $0.0163)
+    first diff at row 0: got (174595799.9416,) expected (168597.286,)
+[169/265] q19v3/spec bare pi:grok-4.5 r10: exact (1/1 rows, 4 queries, 11s, $0.0170)
+[170/265] q19v3/stakeholder bare pi:grok-4.7 r10: exact (1/1 rows, 5 queries, 14s, $0.0223)
+[171/265] q19v3/spec bare pi:grok-4.7 r10: exact (1/1 rows, 5 queries, 14s, $0.0266)
+[172/265] q18v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 16 queries, 35s, $0.0537)
+[173/265] q20v3/stakeholder bare pi:grok-4.5 r10: rows_differ (13/9 rows, 10 queries, 13s, $0.0289)
+    got 13 rows, expected 9
+[174/265] q20v3/spec bare pi:grok-4.5 r10: extra_columns (9/9 rows, 8 queries, 12s, $0.0231)
+[175/265] q20v3/terse bare pi:grok-4.7 r10: extra_columns (9/9 rows, 12 queries, 25s, $0.0420)
+[176/265] q20v3/terse bare pi:grok-4.5 r10: exact (9/9 rows, 21 queries, 28s, $0.0577)
+[177/265] q19v3/terse bare pi:grok-4.7 r10: values_differ (1/1 rows, 11 queries, 43s, $0.0507)
+    first diff at row 0: got (174595799.9416,) expected (168597.286,)
+[178/265] q20v3/stakeholder bare pi:grok-4.7 r10: extra_columns (9/9 rows, 11 queries, 24s, $0.0299)
+[179/265] q20v3/spec bare pi:grok-4.7 r10: extra_columns (9/9 rows, 11 queries, 18s, $0.0323)
+[180/265] q21v3/stakeholder bare pi:grok-4.5 r10: extra_columns (47/47 rows, 8 queries, 13s, $0.0219)
+[181/265] q21v3/spec bare pi:grok-4.5 r10: extra_columns (47/47 rows, 6 queries, 11s, $0.0157)
+[182/265] q16v3/terse bare pi:grok-4.7 r10: rows_differ (150/2762 rows, 17 queries, 105s, $0.0974)
+    got 150 rows, expected 2762
+[183/265] q21v3/spec bare pi:grok-4.7 r10: extra_columns (47/47 rows, 6 queries, 16s, $0.0229)
+[184/265] q21v3/terse bare pi:grok-4.5 r10: extra_columns (47/47 rows, 10 queries, 30s, $0.0338)
+[185/265] q21v3/terse bare pi:grok-4.7 r10: exact (47/47 rows, 8 queries, 31s, $0.0336)
+[186/265] h06v3/terse bare pi:grok-4.7 r9: values_differ (5/5 rows, 45 queries, 385s, $0.6578)
+    first diff at row 1: got ('Supplier#000000798',) expected ('Supplier#000000962',)
+[187/265] q21v3/stakeholder bare pi:grok-4.7 r10: extra_columns (47/47 rows, 12 queries, 28s, $0.0355)
+[188/265] q22v3/spec bare pi:grok-4.5 r10: extra_columns (7/7 rows, 4 queries, 9s, $0.0126)
+[189/265] q22v3/terse bare pi:grok-4.5 r10: rows_differ (1/7 rows, 12 queries, 23s, $0.0251)
+    got 1 rows, expected 7
+[190/265] q22v3/stakeholder bare pi:grok-4.7 r10: extra_columns (7/7 rows, 6 queries, 15s, $0.0265)
+[191/265] q22v3/stakeholder bare pi:grok-4.5 r10: extra_columns (7/7 rows, 5 queries, 17s, $0.0227)
+[192/265] q22v3/spec bare pi:grok-4.7 r10: extra_columns (7/7 rows, 4 queries, 16s, $0.0226)
+[193/265] n01v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 7 queries, 13s, $0.0222)
+[194/265] n01v3/terse bare pi:grok-4.5 r10: exact (5/5 rows, 7 queries, 18s, $0.0276)
+[195/265] n01v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 5 queries, 11s, $0.0139)
+[196/265] n01v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 7 queries, 12s, $0.0227)
+[197/265] n01v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 8 queries, 17s, $0.0285)
+[198/265] n02v3/terse bare pi:grok-4.5 r10: exact (5/5 rows, 8 queries, 11s, $0.0175)
+[199/265] n02v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 8 queries, 10s, $0.0133)
+[200/265] n02v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 10 queries, 13s, $0.0279)
+[201/265] n02v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 6 queries, 11s, $0.0199)
+[202/265] n03v3/terse bare pi:grok-4.5 r10: extra_columns (5/5 rows, 6 queries, 10s, $0.0140)
+[203/265] n02v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 10 queries, 17s, $0.0332)
+[204/265] n02v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 17s, $0.0327)
+[205/265] n01v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 10 queries, 38s, $0.0395)
+[206/265] n03v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 7 queries, 12s, $0.0152)
+[207/265] n03v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 7 queries, 13s, $0.0248)
+[208/265] n03v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 7 queries, 11s, $0.0202)
+[209/265] n03v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 10 queries, 19s, $0.0381)
+[210/265] n04v3/stakeholder bare pi:grok-4.5 r10: values_differ (12/12 rows, 3 queries, 10s, $0.0104)
+    no declared column matches change on the paired rows
+[211/265] n04v3/terse bare pi:grok-4.5 r10: exact (12/12 rows, 5 queries, 14s, $0.0203)
+[212/265] n03v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 7 queries, 18s, $0.0230)
+[213/265] n04v3/spec bare pi:grok-4.5 r10: values_differ (12/12 rows, 3 queries, 9s, $0.0094)
+    no declared column matches change on the paired rows
+[214/265] n04v3/terse bare pi:grok-4.7 r10: extra_columns (12/12 rows, 6 queries, 19s, $0.0269)
+[215/265] n04v3/stakeholder bare pi:grok-4.7 r10: extra_columns (12/12 rows, 6 queries, 14s, $0.0300)
+[216/265] n04v3/spec bare pi:grok-4.7 r10: extra_columns (12/12 rows, 6 queries, 15s, $0.0290)
+[217/265] n05v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 6 queries, 12s, $0.0171)
+[218/265] n05v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 16s, $0.0234)
+[219/265] n05v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 14s, $0.0158)
+[220/265] n05v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 17s, $0.0343)
+[221/265] n06v3/terse bare pi:grok-4.5 r10: exact (5/5 rows, 6 queries, 14s, $0.0166)
+[222/265] n05v3/terse bare pi:grok-4.5 r10: values_differ (5/5 rows, 7 queries, 28s, $0.0259)
+    no declared column matches avg_orders_per_customer on the paired rows
+[223/265] n06v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 13s, $0.0146)
+[224/265] n06v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 4 queries, 12s, $0.0181)
+[225/265] q22v3/terse bare pi:grok-4.7 r10: rows_differ (1/7 rows, 17 queries, 104s, $0.0901)
+    got 1 rows, expected 7
+[226/265] n06v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 8 queries, 23s, $0.0301)
+[227/265] n06v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 13 queries, 28s, $0.0436)
+[228/265] n06v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 6 queries, 19s, $0.0282)
+[229/265] h01v3/terse bare pi:grok-4.5 r10: extra_columns (8/8 rows, 6 queries, 20s, $0.0200)
+[230/265] h01v3/stakeholder bare pi:grok-4.5 r10: extra_columns (8/8 rows, 4 queries, 16s, $0.0167)
+[231/265] h01v3/spec bare pi:grok-4.7 r10: extra_columns (8/8 rows, 5 queries, 14s, $0.0225)
+[232/265] h01v3/spec bare pi:grok-4.5 r10: extra_columns (8/8 rows, 5 queries, 16s, $0.0197)
+[233/265] h01v3/stakeholder bare pi:grok-4.7 r10: extra_columns (8/8 rows, 8 queries, 22s, $0.0353)
+[234/265] h02v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 6 queries, 20s, $0.0256)
+[235/265] h02v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 5 queries, 19s, $0.0281)
+[236/265] h02v3/terse bare pi:grok-4.5 r10: extra_columns (5/5 rows, 9 queries, 38s, $0.0292)
+[237/265] n05v3/terse bare pi:grok-4.7 r10: exact (5/5 rows, 11 queries, 91s, $0.0714)
+[238/265] h03v3/terse bare pi:grok-4.5 r10: extra_columns (25/25 rows, 9 queries, 26s, $0.0387)
+[239/265] h02v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 8 queries, 41s, $0.0489)
+[240/265] h03v3/stakeholder bare pi:grok-4.5 r10: extra_columns (25/25 rows, 6 queries, 20s, $0.0284)
+[241/265] h01v3/terse bare pi:grok-4.7 r10: extra_columns (8/8 rows, 10 queries, 72s, $0.0623)
+[242/265] h03v3/spec bare pi:grok-4.5 r10: extra_columns (25/25 rows, 6 queries, 17s, $0.0191)
+[243/265] h02v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 59s, $0.0621)
+[244/265] h03v3/stakeholder bare pi:grok-4.7 r10: extra_columns (25/25 rows, 7 queries, 47s, $0.0556)
+[245/265] h04v3/terse bare pi:grok-4.5 r10: extra_columns (5/5 rows, 15 queries, 41s, $0.0735)
+[246/265] h04v3/stakeholder bare pi:grok-4.5 r10: extra_columns (5/5 rows, 11 queries, 38s, $0.0380)
+[247/265] h04v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 7 queries, 18s, $0.0286)
+[248/265] h02v3/terse bare pi:grok-4.7 r10: values_differ (5/5 rows, 15 queries, 114s, $0.1158)
+    no declared column matches sprees on the paired rows
+[249/265] h03v3/terse bare pi:grok-4.7 r10: exact (25/25 rows, 14 queries, 87s, $0.1077)
+[250/265] h03v3/spec bare pi:grok-4.7 r10: extra_columns (25/25 rows, 11 queries, 70s, $0.0796)
+[251/265] h05v3/terse bare pi:grok-4.5 r10: values_differ (30/30 rows, 11 queries, 21s, $0.0235)
+    no declared column matches change on the paired rows
+[252/265] h05v3/stakeholder bare pi:grok-4.5 r10: extra_columns (30/30 rows, 8 queries, 18s, $0.0238)
+[253/265] h05v3/spec bare pi:grok-4.5 r10: extra_columns (30/30 rows, 11 queries, 26s, $0.0282)
+[254/265] h05v3/spec bare pi:grok-4.7 r10: extra_columns (30/30 rows, 9 queries, 23s, $0.0279)
+[255/265] h04v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 12 queries, 81s, $0.0723)
+[256/265] h05v3/stakeholder bare pi:grok-4.7 r10: extra_columns (30/30 rows, 10 queries, 36s, $0.0389)
+[257/265] h04v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 9 queries, 62s, $0.0556)
+[258/265] h06v3/spec bare pi:grok-4.5 r10: extra_columns (5/5 rows, 5 queries, 15s, $0.0254)
+[259/265] h06v3/stakeholder bare pi:grok-4.5 r10: columns_differ (5/5 rows, 7 queries, 18s, $0.0260)
+    got 5 columns ['supplier_key', 'country', 'rank_1995', 'rank_1996', 'improvement'], expected 1 ['supplier']
+[260/265] h05v3/terse bare pi:grok-4.7 r10: extra_columns (30/30 rows, 11 queries, 63s, $0.0588)
+[261/265] h06v3/terse bare pi:grok-4.5 r10: columns_differ (5/5 rows, 11 queries, 51s, $0.0710)
+    got 3 columns ['s_suppkey', 's_name', 'rank_improvement'], expected 1 ['supplier']
+[262/265] h06v3/stakeholder bare pi:grok-4.7 r10: extra_columns (5/5 rows, 16 queries, 94s, $0.1170)
+[263/265] h06v3/spec bare pi:grok-4.7 r10: extra_columns (5/5 rows, 16 queries, 113s, $0.1424)
+[264/265] h04v3/terse bare pi:grok-4.7 r10: extra_columns (5/5 rows, 23 queries, 302s, $0.3239)
+[265/265] h06v3/terse bare pi:grok-4.7 r10: exact (5/5 rows, 45 queries, 411s, $0.6233)
+
+h01v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       5.7       18    $0.0215
+  bare   pi:grok-4.7        10/10         10/10         10/10       8.1       22    $0.0406
+
+h02v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         8/10         10/10         10/10       6.2       23    $0.0320
+  bare   pi:grok-4.7         0/10         10/10         10/10      11.4       54    $0.0721
+
+h03v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       6.8       22    $0.0263
+  bare   pi:grok-4.7        10/10         10/10         10/10      11.0       57    $0.0757
+
+h04v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10      11.6       34    $0.0477
+  bare   pi:grok-4.7         9/10          9/10         10/10      19.0      117    $0.1714
+
+h05v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10          9/10         10/10       9.1       19    $0.0287
+  bare   pi:grok-4.7         8/10          9/10          9/10      10.6       39    $0.0510
+
+h06v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         2/10          1/10         10/10       6.9       19    $0.0291
+  bare   pi:grok-4.7         1/10          8/10         10/10      20.7       95    $0.1789
+
+n01v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       6.1       14    $0.0175
+  bare   pi:grok-4.7        10/10         10/10         10/10       8.1       18    $0.0293
+
+n02v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       7.3       10    $0.0150
+  bare   pi:grok-4.7        10/10         10/10         10/10      10.0       18    $0.0288
+
+n03v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       6.9       11    $0.0167
+  bare   pi:grok-4.7        10/10         10/10         10/10       8.4       19    $0.0293
+
+n04v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         9/10          7/10          8/10       4.8       15    $0.0196
+  bare   pi:grok-4.7         8/10          9/10          8/10       5.6       17    $0.0271
+
+n05v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         1/10         10/10         10/10       5.0       15    $0.0182
+  bare   pi:grok-4.7         8/10         10/10         10/10       8.1       21    $0.0354
+
+n06v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       5.2       13    $0.0175
+  bare   pi:grok-4.7        10/10         10/10         10/10       9.8       27    $0.0395
+
+q01v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       2.1        9    $0.0120
+  bare   pi:grok-4.7        10/10         10/10         10/10       4.9       26    $0.0399
+
+q02v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         3/10         10/10         10/10       8.3       13    $0.0225
+  bare   pi:grok-4.7        10/10         10/10         10/10       9.3       20    $0.0343
+
+q03v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       4.8       10    $0.0142
+  bare   pi:grok-4.7        10/10         10/10         10/10       6.0       16    $0.0241
+
+q04v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       3.9       10    $0.0139
+  bare   pi:grok-4.7        10/10         10/10         10/10       5.1       15    $0.0217
+
+q05v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       9.1       12    $0.0194
+  bare   pi:grok-4.7        10/10         10/10         10/10      10.3       18    $0.0287
+
+q06v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         9/10         10/10         10/10       3.2        9    $0.0117
+  bare   pi:grok-4.7        10/10         10/10         10/10       6.4       24    $0.0300
+
+q07v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       7.7       13    $0.0199
+  bare   pi:grok-4.7        10/10         10/10         10/10       8.3       21    $0.0305
+
+q08v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10      12.6       16    $0.0241
+  bare   pi:grok-4.7        10/10         10/10         10/10      13.0       21    $0.0320
+
+q09v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       9.2       11    $0.0182
+  bare   pi:grok-4.7        10/10         10/10         10/10      12.3       20    $0.0314
+
+q10v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         1/10         10/10         10/10       6.2       12    $0.0182
+  bare   pi:grok-4.7         1/10         10/10         10/10       8.3       20    $0.0413
+
+q11v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       7.1       14    $0.0188
+  bare   pi:grok-4.7         0/10         10/10         10/10      10.3       21    $0.0365
+
+q12v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10         10/10         10/10       4.8       11    $0.0171
+  bare   pi:grok-4.7         0/10         10/10         10/10       6.1       20    $0.0287
+
+q13v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         3/10         10/10         10/10       5.2       14    $0.0179
+  bare   pi:grok-4.7         4/10         10/10         10/10       9.6       28    $0.0370
+
+q14v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       4.4       10    $0.0135
+  bare   pi:grok-4.7         9/10         10/10         10/10       6.1       14    $0.0242
+
+q15v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         6/10         10/10         10/10       5.2       10    $0.0148
+  bare   pi:grok-4.7        10/10         10/10         10/10       6.5       17    $0.0244
+
+q16v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10         10/10         10/10       6.0       11    $0.0165
+  bare   pi:grok-4.7         0/10         10/10         10/10      11.4       21    $0.0467
+
+q17v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       6.8       15    $0.0196
+  bare   pi:grok-4.7        10/10         10/10         10/10       7.5       21    $0.0275
+
+q18v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10         10/10         10/10       4.6       10    $0.0155
+  bare   pi:grok-4.7         9/10         10/10         10/10       8.6       17    $0.0327
+
+q19v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10         10/10         10/10       5.2       13    $0.0171
+  bare   pi:grok-4.7         0/10         10/10         10/10       7.8       22    $0.0343
+
+q20v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         6/10          7/10         10/10      11.7       20    $0.0290
+  bare   pi:grok-4.7        10/10          9/10         10/10      11.6       24    $0.0334
+
+q21v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5        10/10         10/10         10/10       7.2       16    $0.0210
+  bare   pi:grok-4.7        10/10         10/10         10/10       8.8       24    $0.0336
+
+q22v3                       terse   stakeholder          spec   queries   wall_s   cost/run
+  bare   pi:grok-4.5         0/10         10/10         10/10       7.0       17    $0.0219
+  bare   pi:grok-4.7         0/10         10/10         10/10      10.4       20    $0.0578
+
+1808/2040 correct; misses by verdict: {'values_differ': 107, 'rows_differ': 99, 'columns_differ': 22, 'missing_columns': 4}
